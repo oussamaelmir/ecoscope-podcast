@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-11-29",
+    "date": "2026-11-29",
+    "title": "ÉcoScope — 29/11/2026 : Bourse en repli, aide au logement et investissement hôtelier autour de 2030",
+    "description": "Au programme de cet épisode : une semaine difficile pour la Bourse de Casablanca, dont l'indice phare a reculé de deux pour cent. Nous ferons ensuite le point sur le programme d'aide directe au logement, qui a déjà mobilisé plus de dix milliards de dirhams depuis son lancement. Et enfin, nous parlerons investissement hôtelier, avec un grand rendez-vous organisé à Casablanca pour préparer l'horizon 2030.",
+    "filename": "ecoscope-2026-11-29.mp3",
+    "bytes": 4837016,
+    "duration": 302
+  },
+  {
     "guid": "ecoscope-2026-11-28",
     "date": "2026-11-28",
     "title": "ÉcoScope — 28/11/2026 : Résultats bancaires, chute des importations de blé et introduction en Bourse de Retail Holding",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-09-28.mp3",
     "bytes": 5143351,
     "duration": 321
-  },
-  {
-    "guid": "ecoscope-2026-09-27",
-    "date": "2026-09-27",
-    "title": "ÉcoScope — 27/09/2026 : Managem multiplie son bénéfice par dix, Boumadine revalorisé à 3,5 milliards de dollars, la Bourse de Casablanca dans le vert",
-    "description": "Au programme de cet épisode : le groupe minier Managem réalise un bond spectaculaire de son bénéfice net, multiplié par dix en un an. Le projet minier Boumadine voit sa valeur plus que doubler selon une nouvelle évaluation. Et la Bourse de Casablanca termine la semaine dans le vert, avec un MASI en hausse de un virgule vingt-huit pour cent.",
-    "filename": "ecoscope-2026-09-27.mp3",
-    "bytes": 4477674,
-    "duration": 279
   }
 ]

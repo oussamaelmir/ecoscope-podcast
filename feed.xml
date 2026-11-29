@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 28 Nov 2026 07:03:42 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:03:22 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 29/11/2026 : Bourse en repli, aide au logement et investissement hôtelier autour de 2030</title>
+      <description>Au programme de cet épisode : une semaine difficile pour la Bourse de Casablanca, dont l'indice phare a reculé de deux pour cent. Nous ferons ensuite le point sur le programme d'aide directe au logement, qui a déjà mobilisé plus de dix milliards de dirhams depuis son lancement. Et enfin, nous parlerons investissement hôtelier, avec un grand rendez-vous organisé à Casablanca pour préparer l'horizon 2030.</description>
+      <itunes:summary>Au programme de cet épisode : une semaine difficile pour la Bourse de Casablanca, dont l'indice phare a reculé de deux pour cent. Nous ferons ensuite le point sur le programme d'aide directe au logement, qui a déjà mobilisé plus de dix milliards de dirhams depuis son lancement. Et enfin, nous parlerons investissement hôtelier, avec un grand rendez-vous organisé à Casablanca pour préparer l'horizon 2030.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-29.mp3" length="4837016" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>302</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 28/11/2026 : Résultats bancaires, chute des importations de blé et introduction en Bourse de Retail Holding</title>
       <description>Au programme aujourd'hui : Attijariwafa bank profite à plein de la dynamique des grands chantiers du Maroc, avec des résultats en hausse à fin septembre. Ensuite, les importations de blé devraient chuter de quarante-quatre pour cent cette année, grâce au retour des pluies et au rebond de la récolte nationale. Et enfin, Retail Holding, la filiale immobilière du groupe LabelVie, s'apprête à faire son entrée à la Bourse de Casablanca après le feu vert de l'AMMC.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-09-28</guid>
       <pubDate>Mon, 28 Sep 2026 06:00:00 +0100</pubDate>
       <itunes:duration>321</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 27/09/2026 : Managem multiplie son bénéfice par dix, Boumadine revalorisé à 3,5 milliards de dollars, la Bourse de Casablanca dans le vert</title>
-      <description>Au programme de cet épisode : le groupe minier Managem réalise un bond spectaculaire de son bénéfice net, multiplié par dix en un an. Le projet minier Boumadine voit sa valeur plus que doubler selon une nouvelle évaluation. Et la Bourse de Casablanca termine la semaine dans le vert, avec un MASI en hausse de un virgule vingt-huit pour cent.</description>
-      <itunes:summary>Au programme de cet épisode : le groupe minier Managem réalise un bond spectaculaire de son bénéfice net, multiplié par dix en un an. Le projet minier Boumadine voit sa valeur plus que doubler selon une nouvelle évaluation. Et la Bourse de Casablanca termine la semaine dans le vert, avec un MASI en hausse de un virgule vingt-huit pour cent.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-09-27.mp3" length="4477674" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-09-27</guid>
-      <pubDate>Sun, 27 Sep 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>279</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
