@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Nov 2026 07:03:22 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:03:24 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 30/11/2026 : Tourisme en hausse, label européen et phosphore durable</title>
+      <description>Au programme aujourd'hui : le tourisme marocain continue sur sa lancée avec près de dix-sept virgule quatre millions de visiteurs en dix mois, une performance tirée par le transport aérien. Côté industrie, un compromis franco-allemand sur le label « Made in Europe » exclut le Maroc, et des experts tirent la sonnette d'alarme. Et enfin, Benguérir accueille pour la première fois en Afrique un grand congrès mondial sur le phosphore durable, co-organisé avec le Groupe OCP.</description>
+      <itunes:summary>Au programme aujourd'hui : le tourisme marocain continue sur sa lancée avec près de dix-sept virgule quatre millions de visiteurs en dix mois, une performance tirée par le transport aérien. Côté industrie, un compromis franco-allemand sur le label « Made in Europe » exclut le Maroc, et des experts tirent la sonnette d'alarme. Et enfin, Benguérir accueille pour la première fois en Afrique un grand congrès mondial sur le phosphore durable, co-organisé avec le Groupe OCP.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-30.mp3" length="5253258" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>328</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 29/11/2026 : Bourse en repli, aide au logement et investissement hôtelier autour de 2030</title>
       <description>Au programme de cet épisode : une semaine difficile pour la Bourse de Casablanca, dont l'indice phare a reculé de deux pour cent. Nous ferons ensuite le point sur le programme d'aide directe au logement, qui a déjà mobilisé plus de dix milliards de dirhams depuis son lancement. Et enfin, nous parlerons investissement hôtelier, avec un grand rendez-vous organisé à Casablanca pour préparer l'horizon 2030.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-09-29</guid>
       <pubDate>Tue, 29 Sep 2026 06:00:00 +0100</pubDate>
       <itunes:duration>302</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 28/09/2026 : Croissance à 4,4%, tour de vis budgétaire et tourisme à Agadir</title>
-      <description>Bank Al-Maghrib revoit ses prévisions de croissance à la hausse pour 2026, portée par une récolte céréalière exceptionnelle et des créations d'emplois solides. Le gouvernement, lui, prépare un budget 2027 sous le signe de la rigueur, en limitant les recrutements dans la fonction publique et en comprimant les dépenses de fonctionnement. Et à Agadir, la saison estivale affiche un taux d'occupation proche de quatre-vingts pour cent, mais les professionnels tirent la sonnette d'alarme sur le manque criant de nouvelles infrastructures hôtelières.</description>
-      <itunes:summary>Bank Al-Maghrib revoit ses prévisions de croissance à la hausse pour 2026, portée par une récolte céréalière exceptionnelle et des créations d'emplois solides. Le gouvernement, lui, prépare un budget 2027 sous le signe de la rigueur, en limitant les recrutements dans la fonction publique et en comprimant les dépenses de fonctionnement. Et à Agadir, la saison estivale affiche un taux d'occupation proche de quatre-vingts pour cent, mais les professionnels tirent la sonnette d'alarme sur le manque criant de nouvelles infrastructures hôtelières.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-09-28.mp3" length="5143351" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-09-28</guid>
-      <pubDate>Mon, 28 Sep 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>321</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
