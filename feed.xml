@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 30 Nov 2026 07:03:24 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:03:23 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 01/12/2026 : Rachat de la BMCI, déficit commercial record et transferts des MRE</title>
+      <description>Au programme aujourd'hui : une opération bancaire historique avec Holmarcom qui finalise le rachat de la BMCI et prépare une fusion avec Crédit du Maroc. Nous ferons ensuite le point sur les chiffres du commerce extérieur, avec un déficit commercial qui atteint un niveau record à fin octobre. Et pour terminer, bonne nouvelle du côté de la diaspora et du tourisme : les transferts des Marocains résidant à l'étranger et les recettes voyages continuent de battre des records.</description>
+      <itunes:summary>Au programme aujourd'hui : une opération bancaire historique avec Holmarcom qui finalise le rachat de la BMCI et prépare une fusion avec Crédit du Maroc. Nous ferons ensuite le point sur les chiffres du commerce extérieur, avec un déficit commercial qui atteint un niveau record à fin octobre. Et pour terminer, bonne nouvelle du côté de la diaspora et du tourisme : les transferts des Marocains résidant à l'étranger et les recettes voyages continuent de battre des records.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-01.mp3" length="4722051" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>295</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 30/11/2026 : Tourisme en hausse, label européen et phosphore durable</title>
       <description>Au programme aujourd'hui : le tourisme marocain continue sur sa lancée avec près de dix-sept virgule quatre millions de visiteurs en dix mois, une performance tirée par le transport aérien. Côté industrie, un compromis franco-allemand sur le label « Made in Europe » exclut le Maroc, et des experts tirent la sonnette d'alarme. Et enfin, Benguérir accueille pour la première fois en Afrique un grand congrès mondial sur le phosphore durable, co-organisé avec le Groupe OCP.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-09-30</guid>
       <pubDate>Wed, 30 Sep 2026 06:00:00 +0100</pubDate>
       <itunes:duration>339</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 29/09/2026 : BERD, interchange bancaire et trafic aérien</title>
-      <description>Au programme aujourd'hui : la BERD confirme sa confiance dans l'économie marocaine en relevant sa prévision de croissance à quatre virgule huit pour cent pour 2026. Ensuite, une bonne nouvelle pour les commerçants : Bank Al-Maghrib abaisse les frais d'interchange sur les paiements par carte à compter du premier octobre. Et enfin, les aéroports marocains continuent sur leur lancée, avec plus de vingt-deux millions de passagers enregistrés en seulement sept mois.</description>
-      <itunes:summary>Au programme aujourd'hui : la BERD confirme sa confiance dans l'économie marocaine en relevant sa prévision de croissance à quatre virgule huit pour cent pour 2026. Ensuite, une bonne nouvelle pour les commerçants : Bank Al-Maghrib abaisse les frais d'interchange sur les paiements par carte à compter du premier octobre. Et enfin, les aéroports marocains continuent sur leur lancée, avec plus de vingt-deux millions de passagers enregistrés en seulement sept mois.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-09-29.mp3" length="4839457" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-09-29</guid>
-      <pubDate>Tue, 29 Sep 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>302</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-01",
+    "date": "2026-12-01",
+    "title": "ÉcoScope — 01/12/2026 : Rachat de la BMCI, déficit commercial record et transferts des MRE",
+    "description": "Au programme aujourd'hui : une opération bancaire historique avec Holmarcom qui finalise le rachat de la BMCI et prépare une fusion avec Crédit du Maroc. Nous ferons ensuite le point sur les chiffres du commerce extérieur, avec un déficit commercial qui atteint un niveau record à fin octobre. Et pour terminer, bonne nouvelle du côté de la diaspora et du tourisme : les transferts des Marocains résidant à l'étranger et les recettes voyages continuent de battre des records.",
+    "filename": "ecoscope-2026-12-01.mp3",
+    "bytes": 4722051,
+    "duration": 295
+  },
+  {
     "guid": "ecoscope-2026-11-30",
     "date": "2026-11-30",
     "title": "ÉcoScope — 30/11/2026 : Tourisme en hausse, label européen et phosphore durable",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-09-30.mp3",
     "bytes": 5432187,
     "duration": 339
-  },
-  {
-    "guid": "ecoscope-2026-09-29",
-    "date": "2026-09-29",
-    "title": "ÉcoScope — 29/09/2026 : BERD, interchange bancaire et trafic aérien",
-    "description": "Au programme aujourd'hui : la BERD confirme sa confiance dans l'économie marocaine en relevant sa prévision de croissance à quatre virgule huit pour cent pour 2026. Ensuite, une bonne nouvelle pour les commerçants : Bank Al-Maghrib abaisse les frais d'interchange sur les paiements par carte à compter du premier octobre. Et enfin, les aéroports marocains continuent sur leur lancée, avec plus de vingt-deux millions de passagers enregistrés en seulement sept mois.",
-    "filename": "ecoscope-2026-09-29.mp3",
-    "bytes": 4839457,
-    "duration": 302
   }
 ]
