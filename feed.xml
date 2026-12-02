@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 01 Dec 2026 07:03:23 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:03:10 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 02/12/2026 : Smartphones plus chers, budget santé record et révision du MASI</title>
+      <description>Au programme aujourd'hui : le projet de loi de finances 2027 réserve des surprises, avec des smartphones qui vont coûter plus cher et des boissons alcoolisées moins taxées. Ensuite, le ministère de la Santé affiche un budget record de quarante-six virgule trois milliards de dirhams pour accélérer la réforme du système de soins. Et enfin, la Bourse de Casablanca lance une consultation publique sur la refonte de son indice phare, le MASI.</description>
+      <itunes:summary>Au programme aujourd'hui : le projet de loi de finances 2027 réserve des surprises, avec des smartphones qui vont coûter plus cher et des boissons alcoolisées moins taxées. Ensuite, le ministère de la Santé affiche un budget record de quarante-six virgule trois milliards de dirhams pour accélérer la réforme du système de soins. Et enfin, la Bourse de Casablanca lance une consultation publique sur la refonte de son indice phare, le MASI.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-02.mp3" length="4787253" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>299</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 01/12/2026 : Rachat de la BMCI, déficit commercial record et transferts des MRE</title>
       <description>Au programme aujourd'hui : une opération bancaire historique avec Holmarcom qui finalise le rachat de la BMCI et prépare une fusion avec Crédit du Maroc. Nous ferons ensuite le point sur les chiffres du commerce extérieur, avec un déficit commercial qui atteint un niveau record à fin octobre. Et pour terminer, bonne nouvelle du côté de la diaspora et du tourisme : les transferts des Marocains résidant à l'étranger et les recettes voyages continuent de battre des records.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-01</guid>
       <pubDate>Thu, 01 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>274</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 30/09/2026 : El Mansouri cheffe du gouvernement, record au GII et résilience de l'OCP</title>
-      <description>Au programme aujourd'hui : Fatima Ezzahra El Mansouri vient d'être nommée cheffe du gouvernement par le Roi Mohammed VI, une première qui va remodeler les orientations économiques du pays. Ensuite, le Maroc signe son meilleur classement historique à l'Indice mondial de l'innovation. Et enfin, le groupe OCP confirme sa solidité face à la flambée des prix du soufre.</description>
-      <itunes:summary>Au programme aujourd'hui : Fatima Ezzahra El Mansouri vient d'être nommée cheffe du gouvernement par le Roi Mohammed VI, une première qui va remodeler les orientations économiques du pays. Ensuite, le Maroc signe son meilleur classement historique à l'Indice mondial de l'innovation. Et enfin, le groupe OCP confirme sa solidité face à la flambée des prix du soufre.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-09-30.mp3" length="5432187" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-09-30</guid>
-      <pubDate>Wed, 30 Sep 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>339</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

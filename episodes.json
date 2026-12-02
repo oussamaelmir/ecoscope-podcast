@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-02",
+    "date": "2026-12-02",
+    "title": "ÉcoScope — 02/12/2026 : Smartphones plus chers, budget santé record et révision du MASI",
+    "description": "Au programme aujourd'hui : le projet de loi de finances 2027 réserve des surprises, avec des smartphones qui vont coûter plus cher et des boissons alcoolisées moins taxées. Ensuite, le ministère de la Santé affiche un budget record de quarante-six virgule trois milliards de dirhams pour accélérer la réforme du système de soins. Et enfin, la Bourse de Casablanca lance une consultation publique sur la refonte de son indice phare, le MASI.",
+    "filename": "ecoscope-2026-12-02.mp3",
+    "bytes": 4787253,
+    "duration": 299
+  },
+  {
     "guid": "ecoscope-2026-12-01",
     "date": "2026-12-01",
     "title": "ÉcoScope — 01/12/2026 : Rachat de la BMCI, déficit commercial record et transferts des MRE",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-01.mp3",
     "bytes": 4387659,
     "duration": 274
-  },
-  {
-    "guid": "ecoscope-2026-09-30",
-    "date": "2026-09-30",
-    "title": "ÉcoScope — 30/09/2026 : El Mansouri cheffe du gouvernement, record au GII et résilience de l'OCP",
-    "description": "Au programme aujourd'hui : Fatima Ezzahra El Mansouri vient d'être nommée cheffe du gouvernement par le Roi Mohammed VI, une première qui va remodeler les orientations économiques du pays. Ensuite, le Maroc signe son meilleur classement historique à l'Indice mondial de l'innovation. Et enfin, le groupe OCP confirme sa solidité face à la flambée des prix du soufre.",
-    "filename": "ecoscope-2026-09-30.mp3",
-    "bytes": 5432187,
-    "duration": 339
   }
 ]
