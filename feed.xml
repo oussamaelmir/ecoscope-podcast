@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 07:03:10 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:03:17 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 03/12/2026 : Sociétés cotées en hausse, dessalement mondial et LGV Marrakech</title>
+      <description>Au programme aujourd'hui : les grandes entreprises cotées à Casablanca affichent des revenus en forte hausse à fin septembre, signe d'une économie qui tourne. Ensuite, le Maroc décroche une reconnaissance internationale remarquable dans le secteur du dessalement de l'eau de mer. Et enfin, le chantier de la ligne à grande vitesse vers Marrakech franchit une nouvelle étape concrète avec l'attribution de contrats majeurs.</description>
+      <itunes:summary>Au programme aujourd'hui : les grandes entreprises cotées à Casablanca affichent des revenus en forte hausse à fin septembre, signe d'une économie qui tourne. Ensuite, le Maroc décroche une reconnaissance internationale remarquable dans le secteur du dessalement de l'eau de mer. Et enfin, le chantier de la ligne à grande vitesse vers Marrakech franchit une nouvelle étape concrète avec l'attribution de contrats majeurs.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-03.mp3" length="5113673" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>319</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 02/12/2026 : Smartphones plus chers, budget santé record et révision du MASI</title>
       <description>Au programme aujourd'hui : le projet de loi de finances 2027 réserve des surprises, avec des smartphones qui vont coûter plus cher et des boissons alcoolisées moins taxées. Ensuite, le ministère de la Santé affiche un budget record de quarante-six virgule trois milliards de dirhams pour accélérer la réforme du système de soins. Et enfin, la Bourse de Casablanca lance une consultation publique sur la refonte de son indice phare, le MASI.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-02</guid>
       <pubDate>Fri, 02 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>297</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 01/10/2026 : BAD et aéroports, Tamwilcom en forme, croissance au T2</title>
-      <description>Au menu de cet épisode : la Banque africaine de développement accorde deux cent soixante-dix millions d'euros pour moderniser nos aéroports. Tamwilcom publie des chiffres solides pour le premier semestre, avec près de vingt-quatre milliards de dirhams de financements mobilisés. Et enfin, un point sur la santé de l'économie marocaine : croissance à quatre pour cent au deuxième trimestre et crédit bancaire en forte progression.</description>
-      <itunes:summary>Au menu de cet épisode : la Banque africaine de développement accorde deux cent soixante-dix millions d'euros pour moderniser nos aéroports. Tamwilcom publie des chiffres solides pour le premier semestre, avec près de vingt-quatre milliards de dirhams de financements mobilisés. Et enfin, un point sur la santé de l'économie marocaine : croissance à quatre pour cent au deuxième trimestre et crédit bancaire en forte progression.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-01.mp3" length="4387659" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-01</guid>
-      <pubDate>Thu, 01 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>274</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-03",
+    "date": "2026-12-03",
+    "title": "ÉcoScope — 03/12/2026 : Sociétés cotées en hausse, dessalement mondial et LGV Marrakech",
+    "description": "Au programme aujourd'hui : les grandes entreprises cotées à Casablanca affichent des revenus en forte hausse à fin septembre, signe d'une économie qui tourne. Ensuite, le Maroc décroche une reconnaissance internationale remarquable dans le secteur du dessalement de l'eau de mer. Et enfin, le chantier de la ligne à grande vitesse vers Marrakech franchit une nouvelle étape concrète avec l'attribution de contrats majeurs.",
+    "filename": "ecoscope-2026-12-03.mp3",
+    "bytes": 5113673,
+    "duration": 319
+  },
+  {
     "guid": "ecoscope-2026-12-02",
     "date": "2026-12-02",
     "title": "ÉcoScope — 02/12/2026 : Smartphones plus chers, budget santé record et révision du MASI",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-02.mp3",
     "bytes": 4753819,
     "duration": 297
-  },
-  {
-    "guid": "ecoscope-2026-10-01",
-    "date": "2026-10-01",
-    "title": "ÉcoScope — 01/10/2026 : BAD et aéroports, Tamwilcom en forme, croissance au T2",
-    "description": "Au menu de cet épisode : la Banque africaine de développement accorde deux cent soixante-dix millions d'euros pour moderniser nos aéroports. Tamwilcom publie des chiffres solides pour le premier semestre, avec près de vingt-quatre milliards de dirhams de financements mobilisés. Et enfin, un point sur la santé de l'économie marocaine : croissance à quatre pour cent au deuxième trimestre et crédit bancaire en forte progression.",
-    "filename": "ecoscope-2026-10-01.mp3",
-    "bytes": 4387659,
-    "duration": 274
   }
 ]
