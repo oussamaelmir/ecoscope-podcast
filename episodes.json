@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-04",
+    "date": "2026-12-04",
+    "title": "ÉcoScope — 04/12/2026 : Réforme des retraites, débat budgétaire et expansion de Marsa Maroc",
+    "description": "Au programme aujourd'hui : le gouvernement franchit une étape décisive dans la réforme des retraites, avec dix virgule six milliards de dirhams engagés pour revaloriser les pensions et doubler les allocations versées aux veuves. Ensuite, à la Chambre des conseillers, le projet de loi de finances 2027 fait débat — entre réalisme des chiffres et demandes d'augmentation des salaires. Et enfin, Marsa Maroc annonce le rachat de la SNTL et de la SOSIPO, une double acquisition qui transforme l'opérateur portuaire en acteur intégré de la logistique nationale.",
+    "filename": "ecoscope-2026-12-04.mp3",
+    "bytes": 5053501,
+    "duration": 315
+  },
+  {
     "guid": "ecoscope-2026-12-03",
     "date": "2026-12-03",
     "title": "ÉcoScope — 03/12/2026 : Sociétés cotées en hausse, dessalement mondial et LGV Marrakech",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-03.mp3",
     "bytes": 4632609,
     "duration": 289
-  },
-  {
-    "guid": "ecoscope-2026-10-02",
-    "date": "2026-10-02",
-    "title": "ÉcoScope — 02/10/2026 : Attijariwafa au Ghana, carburants sous tension et Bourse en recul",
-    "description": "Au programme de cet épisode : Attijariwafa bank franchit une nouvelle étape dans sa conquête de l'Afrique anglophone en prenant le contrôle d'une banque ghanéenne. Ensuite, face à la hausse des prix des carburants, le gouvernement sort de sa réserve et prend des engagements envers les transporteurs. Et enfin, la Bourse de Casablanca tire un bilan mitigé de son troisième trimestre, avec un repli notable de son indice phare.",
-    "filename": "ecoscope-2026-10-02.mp3",
-    "bytes": 4753819,
-    "duration": 297
   }
 ]
