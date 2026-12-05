@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-05",
+    "date": "2026-12-05",
+    "title": "ÉcoScope — 05/12/2026 : OPA sur la BMCI, PLF 2027 adopté et carburant vert à Nador",
+    "description": "Au programme de cet épisode : une nouvelle étape décisive dans la consolidation bancaire avec le dépôt d'une offre publique d'achat obligatoire sur la BMCI. Ensuite, le projet de loi de finances 2027 vient d'être adopté, et il va changer concrètement le quotidien des Marocains dès le mois de janvier. Enfin, le Maroc s'apprête à accueillir l'une des premières usines de carburant d'aviation durable en Afrique du Nord, grâce à un investissement massif de la BERD à Nador West Med.",
+    "filename": "ecoscope-2026-12-05.mp3",
+    "bytes": 5056823,
+    "duration": 315
+  },
+  {
     "guid": "ecoscope-2026-12-04",
     "date": "2026-12-04",
     "title": "ÉcoScope — 04/12/2026 : Réforme des retraites, débat budgétaire et expansion de Marsa Maroc",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-04.mp3",
     "bytes": 5060619,
     "duration": 316
-  },
-  {
-    "guid": "ecoscope-2026-10-03",
-    "date": "2026-10-03",
-    "title": "ÉcoScope — 03/10/2026 : IDE record, échanges extérieurs et crédit bancaire en accélération",
-    "description": "Au programme aujourd'hui : les investissements étrangers atteignent un niveau record, avec un flux net en hausse de soixante-cinq pour cent en seulement huit mois. Ensuite, nous ferons le point sur les échanges extérieurs du Maroc : des exportations automobiles solides, mais un déficit commercial qui se creuse. Et enfin, bonne nouvelle du côté des banques, où le crédit et les dépôts sont en pleine accélération.",
-    "filename": "ecoscope-2026-10-03.mp3",
-    "bytes": 4632609,
-    "duration": 289
   }
 ]

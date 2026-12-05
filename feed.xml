@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 04 Dec 2026 07:03:24 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:03:13 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 05/12/2026 : OPA sur la BMCI, PLF 2027 adopté et carburant vert à Nador</title>
+      <description>Au programme de cet épisode : une nouvelle étape décisive dans la consolidation bancaire avec le dépôt d'une offre publique d'achat obligatoire sur la BMCI. Ensuite, le projet de loi de finances 2027 vient d'être adopté, et il va changer concrètement le quotidien des Marocains dès le mois de janvier. Enfin, le Maroc s'apprête à accueillir l'une des premières usines de carburant d'aviation durable en Afrique du Nord, grâce à un investissement massif de la BERD à Nador West Med.</description>
+      <itunes:summary>Au programme de cet épisode : une nouvelle étape décisive dans la consolidation bancaire avec le dépôt d'une offre publique d'achat obligatoire sur la BMCI. Ensuite, le projet de loi de finances 2027 vient d'être adopté, et il va changer concrètement le quotidien des Marocains dès le mois de janvier. Enfin, le Maroc s'apprête à accueillir l'une des premières usines de carburant d'aviation durable en Afrique du Nord, grâce à un investissement massif de la BERD à Nador West Med.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-05.mp3" length="5056823" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>315</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 04/12/2026 : Réforme des retraites, débat budgétaire et expansion de Marsa Maroc</title>
       <description>Au programme aujourd'hui : le gouvernement franchit une étape décisive dans la réforme des retraites, avec dix virgule six milliards de dirhams engagés pour revaloriser les pensions et doubler les allocations versées aux veuves. Ensuite, à la Chambre des conseillers, le projet de loi de finances 2027 fait débat — entre réalisme des chiffres et demandes d'augmentation des salaires. Et enfin, Marsa Maroc annonce le rachat de la SNTL et de la SOSIPO, une double acquisition qui transforme l'opérateur portuaire en acteur intégré de la logistique nationale.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-04</guid>
       <pubDate>Sun, 04 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>316</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 03/10/2026 : IDE record, échanges extérieurs et crédit bancaire en accélération</title>
-      <description>Au programme aujourd'hui : les investissements étrangers atteignent un niveau record, avec un flux net en hausse de soixante-cinq pour cent en seulement huit mois. Ensuite, nous ferons le point sur les échanges extérieurs du Maroc : des exportations automobiles solides, mais un déficit commercial qui se creuse. Et enfin, bonne nouvelle du côté des banques, où le crédit et les dépôts sont en pleine accélération.</description>
-      <itunes:summary>Au programme aujourd'hui : les investissements étrangers atteignent un niveau record, avec un flux net en hausse de soixante-cinq pour cent en seulement huit mois. Ensuite, nous ferons le point sur les échanges extérieurs du Maroc : des exportations automobiles solides, mais un déficit commercial qui se creuse. Et enfin, bonne nouvelle du côté des banques, où le crédit et les dépôts sont en pleine accélération.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-03.mp3" length="4632609" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-03</guid>
-      <pubDate>Sat, 03 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>289</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
