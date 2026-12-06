@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 05 Dec 2026 07:03:13 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:03:15 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 06/12/2026 : PLF 2027 amendé, Mutandis rachète Enosis et gazole russe en hausse</title>
+      <description>Au programme aujourd'hui : la Chambre des conseillers a adopté le projet de loi de finances 2027 avec des amendements qui vont faire bouger les prix de plusieurs produits. Ensuite, une acquisition majeure dans le secteur de l'hygiène : Mutandis met un milliard et demi de dirhams sur la table pour racheter Enosis. Et enfin, le gazole russe continue d'affluer au Maroc, en hausse spectaculaire de plus de quarante pour cent en un seul mois.</description>
+      <itunes:summary>Au programme aujourd'hui : la Chambre des conseillers a adopté le projet de loi de finances 2027 avec des amendements qui vont faire bouger les prix de plusieurs produits. Ensuite, une acquisition majeure dans le secteur de l'hygiène : Mutandis met un milliard et demi de dirhams sur la table pour racheter Enosis. Et enfin, le gazole russe continue d'affluer au Maroc, en hausse spectaculaire de plus de quarante pour cent en un seul mois.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-06.mp3" length="5340219" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>333</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 05/12/2026 : OPA sur la BMCI, PLF 2027 adopté et carburant vert à Nador</title>
       <description>Au programme de cet épisode : une nouvelle étape décisive dans la consolidation bancaire avec le dépôt d'une offre publique d'achat obligatoire sur la BMCI. Ensuite, le projet de loi de finances 2027 vient d'être adopté, et il va changer concrètement le quotidien des Marocains dès le mois de janvier. Enfin, le Maroc s'apprête à accueillir l'une des premières usines de carburant d'aviation durable en Afrique du Nord, grâce à un investissement massif de la BERD à Nador West Med.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-05</guid>
       <pubDate>Mon, 05 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>322</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 04/10/2026 : Bourse en recul, médicaments russes et souveraineté africaine à Casablanca</title>
-      <description>Au programme ce matin : la Bourse de Casablanca termine une nouvelle semaine dans le rouge, avec un MASI qui lâche près de trois pour cent. Ensuite, une statistique surprenante : le Maroc est devenu la troisième destination mondiale des certificats pharmaceutiques russes. Et enfin, le Casablanca Business Forum 2026 a appelé l'Afrique à construire sa propre souveraineté économique et numérique. On commence.</description>
-      <itunes:summary>Au programme ce matin : la Bourse de Casablanca termine une nouvelle semaine dans le rouge, avec un MASI qui lâche près de trois pour cent. Ensuite, une statistique surprenante : le Maroc est devenu la troisième destination mondiale des certificats pharmaceutiques russes. Et enfin, le Casablanca Business Forum 2026 a appelé l'Afrique à construire sa propre souveraineté économique et numérique. On commence.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-04.mp3" length="5060619" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-04</guid>
-      <pubDate>Sun, 04 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>316</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
