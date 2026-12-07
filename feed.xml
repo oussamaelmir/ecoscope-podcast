@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 06 Dec 2026 07:03:15 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:03:22 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 07/12/2026 : OCDE optimiste pour le Maroc, textile en difficulté et Casablanca Finance City s'agrandit</title>
+      <description>Au programme de cet épisode : l'OCDE publie ses nouvelles prévisions et voit le Maroc croître à quatre virgule sept pour cent en 2026, avec un déficit budgétaire proche de l'objectif gouvernemental. Nous ferons ensuite le point sur le secteur textile et cuir, qui encaisse un troisième recul annuel consécutif de ses exportations. Et nous terminerons par une bonne nouvelle pour Casablanca, avec l'ouverture de deux nouvelles parcelles destinées à étendre le pôle financier de la ville.</description>
+      <itunes:summary>Au programme de cet épisode : l'OCDE publie ses nouvelles prévisions et voit le Maroc croître à quatre virgule sept pour cent en 2026, avec un déficit budgétaire proche de l'objectif gouvernemental. Nous ferons ensuite le point sur le secteur textile et cuir, qui encaisse un troisième recul annuel consécutif de ses exportations. Et nous terminerons par une bonne nouvelle pour Casablanca, avec l'ouverture de deux nouvelles parcelles destinées à étendre le pôle financier de la ville.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-07.mp3" length="5135041" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>320</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 06/12/2026 : PLF 2027 amendé, Mutandis rachète Enosis et gazole russe en hausse</title>
       <description>Au programme aujourd'hui : la Chambre des conseillers a adopté le projet de loi de finances 2027 avec des amendements qui vont faire bouger les prix de plusieurs produits. Ensuite, une acquisition majeure dans le secteur de l'hygiène : Mutandis met un milliard et demi de dirhams sur la table pour racheter Enosis. Et enfin, le gazole russe continue d'affluer au Maroc, en hausse spectaculaire de plus de quarante pour cent en un seul mois.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-06</guid>
       <pubDate>Tue, 06 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>286</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 05/10/2026 : Facture énergétique en hausse, réforme budgétaire à horizon 2032 et Lockheed Martin cible le tissu industriel marocain</title>
-      <description>Au programme ce matin : le pétrole à cent seize dollars le baril alourdit sérieusement la facture énergétique du Maroc, même si l'inflation reste étonnamment maîtrisée. Ensuite, le gouvernement dévoile une feuille de route ambitieuse pour moderniser la gestion des finances publiques jusqu'en 2032. Et enfin, le géant américain Lockheed Martin cible les entreprises marocaines pour intégrer ses chaînes de fabrication mondiales, à l'occasion du Marrakech Airshow.</description>
-      <itunes:summary>Au programme ce matin : le pétrole à cent seize dollars le baril alourdit sérieusement la facture énergétique du Maroc, même si l'inflation reste étonnamment maîtrisée. Ensuite, le gouvernement dévoile une feuille de route ambitieuse pour moderniser la gestion des finances publiques jusqu'en 2032. Et enfin, le géant américain Lockheed Martin cible les entreprises marocaines pour intégrer ses chaînes de fabrication mondiales, à l'occasion du Marrakech Airshow.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-05.mp3" length="5155160" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-05</guid>
-      <pubDate>Mon, 05 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>322</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

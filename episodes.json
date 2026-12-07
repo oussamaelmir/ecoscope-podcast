@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-07",
+    "date": "2026-12-07",
+    "title": "ÉcoScope — 07/12/2026 : OCDE optimiste pour le Maroc, textile en difficulté et Casablanca Finance City s'agrandit",
+    "description": "Au programme de cet épisode : l'OCDE publie ses nouvelles prévisions et voit le Maroc croître à quatre virgule sept pour cent en 2026, avec un déficit budgétaire proche de l'objectif gouvernemental. Nous ferons ensuite le point sur le secteur textile et cuir, qui encaisse un troisième recul annuel consécutif de ses exportations. Et nous terminerons par une bonne nouvelle pour Casablanca, avec l'ouverture de deux nouvelles parcelles destinées à étendre le pôle financier de la ville.",
+    "filename": "ecoscope-2026-12-07.mp3",
+    "bytes": 5135041,
+    "duration": 320
+  },
+  {
     "guid": "ecoscope-2026-12-06",
     "date": "2026-12-06",
     "title": "ÉcoScope — 06/12/2026 : PLF 2027 amendé, Mutandis rachète Enosis et gazole russe en hausse",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-06.mp3",
     "bytes": 4577857,
     "duration": 286
-  },
-  {
-    "guid": "ecoscope-2026-10-05",
-    "date": "2026-10-05",
-    "title": "ÉcoScope — 05/10/2026 : Facture énergétique en hausse, réforme budgétaire à horizon 2032 et Lockheed Martin cible le tissu industriel marocain",
-    "description": "Au programme ce matin : le pétrole à cent seize dollars le baril alourdit sérieusement la facture énergétique du Maroc, même si l'inflation reste étonnamment maîtrisée. Ensuite, le gouvernement dévoile une feuille de route ambitieuse pour moderniser la gestion des finances publiques jusqu'en 2032. Et enfin, le géant américain Lockheed Martin cible les entreprises marocaines pour intégrer ses chaînes de fabrication mondiales, à l'occasion du Marrakech Airshow.",
-    "filename": "ecoscope-2026-10-05.mp3",
-    "bytes": 5155160,
-    "duration": 322
   }
 ]
