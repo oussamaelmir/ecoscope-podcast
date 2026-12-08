@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 07 Dec 2026 07:03:22 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:03:20 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 08/12/2026 : Budget 2027 au Parlement, pouvoir d'achat des ménages et Nador West Med</title>
+      <description>Au programme aujourd'hui : le projet de loi de finances 2027 franchit une étape décisive au Parlement, avec des mesures concrètes sur vos téléphones, vos courses et vos taxes. Ensuite, une bonne nouvelle pour les ménages marocains : le Haut-Commissariat au Plan confirme une hausse du pouvoir d'achat en 2025. Et enfin, cap sur le Nord-Est du Maroc, où sept cent cinq millions de dirhams vont transformer l'arrière-pays du port Nador West Med.</description>
+      <itunes:summary>Au programme aujourd'hui : le projet de loi de finances 2027 franchit une étape décisive au Parlement, avec des mesures concrètes sur vos téléphones, vos courses et vos taxes. Ensuite, une bonne nouvelle pour les ménages marocains : le Haut-Commissariat au Plan confirme une hausse du pouvoir d'achat en 2025. Et enfin, cap sur le Nord-Est du Maroc, où sept cent cinq millions de dirhams vont transformer l'arrière-pays du port Nador West Med.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-08.mp3" length="5000422" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>312</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 07/12/2026 : OCDE optimiste pour le Maroc, textile en difficulté et Casablanca Finance City s'agrandit</title>
       <description>Au programme de cet épisode : l'OCDE publie ses nouvelles prévisions et voit le Maroc croître à quatre virgule sept pour cent en 2026, avec un déficit budgétaire proche de l'objectif gouvernemental. Nous ferons ensuite le point sur le secteur textile et cuir, qui encaisse un troisième recul annuel consécutif de ses exportations. Et nous terminerons par une bonne nouvelle pour Casablanca, avec l'ouverture de deux nouvelles parcelles destinées à étendre le pôle financier de la ville.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-07</guid>
       <pubDate>Wed, 07 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>295</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 06/10/2026 : Crédit bancaire en hausse, bénéfices boursiers et risques agricoles</title>
-      <description>Au programme ce matin : le crédit bancaire franchit un nouveau palier, porté par une envolée des financements à l'investissement. Les sociétés cotées affichent des bénéfices en forte progression, mais attention, le tableau est plus nuancé qu'il n'y paraît. Et enfin, les vagues de chaleur font planer une menace sérieuse sur la prochaine campagne agricole.</description>
-      <itunes:summary>Au programme ce matin : le crédit bancaire franchit un nouveau palier, porté par une envolée des financements à l'investissement. Les sociétés cotées affichent des bénéfices en forte progression, mais attention, le tableau est plus nuancé qu'il n'y paraît. Et enfin, les vagues de chaleur font planer une menace sérieuse sur la prochaine campagne agricole.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-06.mp3" length="4577857" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-06</guid>
-      <pubDate>Tue, 06 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>286</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

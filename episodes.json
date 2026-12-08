@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-08",
+    "date": "2026-12-08",
+    "title": "ÉcoScope — 08/12/2026 : Budget 2027 au Parlement, pouvoir d'achat des ménages et Nador West Med",
+    "description": "Au programme aujourd'hui : le projet de loi de finances 2027 franchit une étape décisive au Parlement, avec des mesures concrètes sur vos téléphones, vos courses et vos taxes. Ensuite, une bonne nouvelle pour les ménages marocains : le Haut-Commissariat au Plan confirme une hausse du pouvoir d'achat en 2025. Et enfin, cap sur le Nord-Est du Maroc, où sept cent cinq millions de dirhams vont transformer l'arrière-pays du port Nador West Med.",
+    "filename": "ecoscope-2026-12-08.mp3",
+    "bytes": 5000422,
+    "duration": 312
+  },
+  {
     "guid": "ecoscope-2026-12-07",
     "date": "2026-12-07",
     "title": "ÉcoScope — 07/12/2026 : OCDE optimiste pour le Maroc, textile en difficulté et Casablanca Finance City s'agrandit",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-07.mp3",
     "bytes": 4730764,
     "duration": 295
-  },
-  {
-    "guid": "ecoscope-2026-10-06",
-    "date": "2026-10-06",
-    "title": "ÉcoScope — 06/10/2026 : Crédit bancaire en hausse, bénéfices boursiers et risques agricoles",
-    "description": "Au programme ce matin : le crédit bancaire franchit un nouveau palier, porté par une envolée des financements à l'investissement. Les sociétés cotées affichent des bénéfices en forte progression, mais attention, le tableau est plus nuancé qu'il n'y paraît. Et enfin, les vagues de chaleur font planer une menace sérieuse sur la prochaine campagne agricole.",
-    "filename": "ecoscope-2026-10-06.mp3",
-    "bytes": 4577857,
-    "duration": 286
   }
 ]
