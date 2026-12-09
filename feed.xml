@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 08 Dec 2026 07:03:20 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:03:12 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 09/12/2026 : PLF 2027 adopté en commission, automobile Maroc-Turquie face à l'Europe, Essaouira Mogador à 2 milliards de dirhams</title>
+      <description>Au programme aujourd'hui : le budget 2027 franchit une étape décisive à la Chambre des représentants et s'apprête à être promulgué. Ensuite, le Maroc et la Turquie coordonnent leur réponse face à un projet européen qui menace l'industrie automobile des deux pays. Et enfin, une grande nouvelle pour Essaouira : deux milliards de dirhams d'investissements hôteliers avec trois enseignes internationales de prestige.</description>
+      <itunes:summary>Au programme aujourd'hui : le budget 2027 franchit une étape décisive à la Chambre des représentants et s'apprête à être promulgué. Ensuite, le Maroc et la Turquie coordonnent leur réponse face à un projet européen qui menace l'industrie automobile des deux pays. Et enfin, une grande nouvelle pour Essaouira : deux milliards de dirhams d'investissements hôteliers avec trois enseignes internationales de prestige.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-09.mp3" length="4432928" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>276</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 08/12/2026 : Budget 2027 au Parlement, pouvoir d'achat des ménages et Nador West Med</title>
       <description>Au programme aujourd'hui : le projet de loi de finances 2027 franchit une étape décisive au Parlement, avec des mesures concrètes sur vos téléphones, vos courses et vos taxes. Ensuite, une bonne nouvelle pour les ménages marocains : le Haut-Commissariat au Plan confirme une hausse du pouvoir d'achat en 2025. Et enfin, cap sur le Nord-Est du Maroc, où sept cent cinq millions de dirhams vont transformer l'arrière-pays du port Nador West Med.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-08</guid>
       <pubDate>Thu, 08 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>291</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 07/10/2026 : Blé, Boeing et aide au logement</title>
-      <description>Au programme aujourd'hui : le gouvernement marocain prend une mesure forte pour protéger le prix du pain face à la flambée du blé sur les marchés mondiaux. Royal Air Maroc achève un cycle historique de livraisons d'avions neufs, un signal fort à l'approche de la Coupe du monde 2030. Et enfin, un nouveau décret améliore concrètement les conditions d'achat pour les bénéficiaires de l'aide directe au logement. Commençons sans attendre.</description>
-      <itunes:summary>Au programme aujourd'hui : le gouvernement marocain prend une mesure forte pour protéger le prix du pain face à la flambée du blé sur les marchés mondiaux. Royal Air Maroc achève un cycle historique de livraisons d'avions neufs, un signal fort à l'approche de la Coupe du monde 2030. Et enfin, un nouveau décret améliore concrètement les conditions d'achat pour les bénéficiaires de l'aide directe au logement. Commençons sans attendre.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-07.mp3" length="4730764" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-07</guid>
-      <pubDate>Wed, 07 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>295</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
