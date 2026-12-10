@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-10",
+    "date": "2026-12-10",
+    "title": "ÉcoScope — 10/12/2026 : Cour des comptes, introduction en bourse de WATEC et suspension des exportations agricoles",
+    "description": "Au menu ce matin : la Cour des comptes tire la sonnette d'alarme sur les finances publiques, l'emploi et l'investissement. Ensuite, WATEC s'apprête à faire son entrée à la Bourse de Casablanca dans une opération à près de 783 millions de dirhams. Et enfin, la suspension des exportations agricoles vers l'Afrique dure depuis bientôt un mois, et les exportateurs liés par des contrats fermes ne savent toujours pas qui va payer.",
+    "filename": "ecoscope-2026-12-10.mp3",
+    "bytes": 4446248,
+    "duration": 277
+  },
+  {
     "guid": "ecoscope-2026-12-09",
     "date": "2026-12-09",
     "title": "ÉcoScope — 09/12/2026 : PLF 2027 adopté en commission, automobile Maroc-Turquie face à l'Europe, Essaouira Mogador à 2 milliards de dirhams",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-09.mp3",
     "bytes": 4565326,
     "duration": 285
-  },
-  {
-    "guid": "ecoscope-2026-10-08",
-    "date": "2026-10-08",
-    "title": "ÉcoScope — 08/10/2026 : Commissions bancaires, Starlink à bord de RAM et boom des fonds immobiliers",
-    "description": "Au programme aujourd'hui : Bank Al-Maghrib abaisse le plafond des commissions sur les paiements par carte bancaire, une mesure concrète pour les commerçants et les consommateurs. Royal Air Maroc devient la première compagnie aérienne africaine à embarquer le Wi-Fi Starlink à bord de ses avions. Et enfin, les fonds immobiliers marocains, les OPCI, affichent une santé éclatante avec cent trente-quatre milliards de dirhams sous gestion et un taux d'occupation qui frôle les cent pour cent.",
-    "filename": "ecoscope-2026-10-08.mp3",
-    "bytes": 4663972,
-    "duration": 291
   }
 ]

@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 09 Dec 2026 07:03:12 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:03:04 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 10/12/2026 : Cour des comptes, introduction en bourse de WATEC et suspension des exportations agricoles</title>
+      <description>Au menu ce matin : la Cour des comptes tire la sonnette d'alarme sur les finances publiques, l'emploi et l'investissement. Ensuite, WATEC s'apprête à faire son entrée à la Bourse de Casablanca dans une opération à près de 783 millions de dirhams. Et enfin, la suspension des exportations agricoles vers l'Afrique dure depuis bientôt un mois, et les exportateurs liés par des contrats fermes ne savent toujours pas qui va payer.</description>
+      <itunes:summary>Au menu ce matin : la Cour des comptes tire la sonnette d'alarme sur les finances publiques, l'emploi et l'investissement. Ensuite, WATEC s'apprête à faire son entrée à la Bourse de Casablanca dans une opération à près de 783 millions de dirhams. Et enfin, la suspension des exportations agricoles vers l'Afrique dure depuis bientôt un mois, et les exportateurs liés par des contrats fermes ne savent toujours pas qui va payer.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-10.mp3" length="4446248" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 09/12/2026 : PLF 2027 adopté en commission, automobile Maroc-Turquie face à l'Europe, Essaouira Mogador à 2 milliards de dirhams</title>
       <description>Au programme aujourd'hui : le budget 2027 franchit une étape décisive à la Chambre des représentants et s'apprête à être promulgué. Ensuite, le Maroc et la Turquie coordonnent leur réponse face à un projet européen qui menace l'industrie automobile des deux pays. Et enfin, une grande nouvelle pour Essaouira : deux milliards de dirhams d'investissements hôteliers avec trois enseignes internationales de prestige.</description>
@@ -673,17 +684,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-09</guid>
       <pubDate>Fri, 09 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>285</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 08/10/2026 : Commissions bancaires, Starlink à bord de RAM et boom des fonds immobiliers</title>
-      <description>Au programme aujourd'hui : Bank Al-Maghrib abaisse le plafond des commissions sur les paiements par carte bancaire, une mesure concrète pour les commerçants et les consommateurs. Royal Air Maroc devient la première compagnie aérienne africaine à embarquer le Wi-Fi Starlink à bord de ses avions. Et enfin, les fonds immobiliers marocains, les OPCI, affichent une santé éclatante avec cent trente-quatre milliards de dirhams sous gestion et un taux d'occupation qui frôle les cent pour cent.</description>
-      <itunes:summary>Au programme aujourd'hui : Bank Al-Maghrib abaisse le plafond des commissions sur les paiements par carte bancaire, une mesure concrète pour les commerçants et les consommateurs. Royal Air Maroc devient la première compagnie aérienne africaine à embarquer le Wi-Fi Starlink à bord de ses avions. Et enfin, les fonds immobiliers marocains, les OPCI, affichent une santé éclatante avec cent trente-quatre milliards de dirhams sous gestion et un taux d'occupation qui frôle les cent pour cent.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-08.mp3" length="4663972" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-08</guid>
-      <pubDate>Thu, 08 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>291</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
