@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-11",
+    "date": "2026-12-11",
+    "title": "ÉcoScope — 11/12/2026 : OCP lève 5 milliards, bilan de Daam Sakane et le Maroc face à l'Europe à l'OMC",
+    "description": "Au programme ce matin : OCP revient en force sur le marché obligataire local avec une levée de fonds de cinq milliards de dirhams. Ensuite, le programme Daam Sakane franchit le cap des cent trente-cinq mille bénéficiaires, un signal fort pour le secteur immobilier. Et enfin, le Maroc monte au créneau à Genève pour défendre ses intérêts face aux nouvelles règles commerciales de l'Union européenne.",
+    "filename": "ecoscope-2026-12-11.mp3",
+    "bytes": 4776000,
+    "duration": 298
+  },
+  {
     "guid": "ecoscope-2026-12-10",
     "date": "2026-12-10",
     "title": "ÉcoScope — 10/12/2026 : Cour des comptes, introduction en bourse de WATEC et suspension des exportations agricoles",
@@ -529,14 +538,5 @@
     "filename": "ecoscope-2026-10-10.mp3",
     "bytes": 4548639,
     "duration": 284
-  },
-  {
-    "guid": "ecoscope-2026-10-09",
-    "date": "2026-10-09",
-    "title": "ÉcoScope — 09/10/2026 : Discours royal au Parlement, record touristique et Marrakech Airshow",
-    "description": "Au programme ce matin : le Roi Mohammed VI prononce un discours devant les deux Chambres du Parlement pour inaugurer la douzième Législature, avec en filigrane la question des priorités économiques du nouveau gouvernement. Côté tourisme, le Maroc franchit la barre des quinze virgule sept millions d'arrivées à fin septembre, en nette progression. Et enfin, le Marrakech Airshow accouche d'accords industriels concrets, avec près de neuf cent cinquante emplois à la clé et une flotte Royal Air Maroc qui va changer de visage.",
-    "filename": "ecoscope-2026-10-09.mp3",
-    "bytes": 4565326,
-    "duration": 285
   }
 ]
