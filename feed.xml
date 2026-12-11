@@ -26,7 +26,30 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 07:03:54 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:06:48 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope Hebdo — semaine du 7 au 11 décembre 2026 : Finances et marchés, immobilier et logement, tourisme et ouverture internationale</title>
+      <description>Au programme aujourd'hui : nous commencerons par les finances et les marchés, avec les investissements étrangers du Golfe, la liquidité bancaire et le chantier du dirham numérique. Nous passerons ensuite à l'immobilier et au logement, avec la nouvelle feuille de route du secteur et les enjeux du vieillissement démographique. Puis cap sur le tourisme et les secteurs porteurs, avant de terminer avec le Maroc sur la scène internationale : Danemark, ASEAN, céréales et lutte contre le blanchiment.
+
+Au sommaire :
+• Finances et marchés : IDE : le Golfe bouscule la hiérarchie des investisseurs étrangers au Maroc ; AWB lance un emprunt obligataire d'un milliard de dirhams ; Liquidité bancaire : le déficit se creuse à 142,2 MMDH ; Dirham numérique : le Maroc affine sa stratégie
+• Immobilier et logement : Feuille de route immobilière 2026-2035 : six chantiers pour transformer le secteur ; Transition démographique : le Maroc vieillit, le logement doit s'adapter ; Habitat rural : coup d'accélérateur pour l'aide à l'auto-construction dès janvier 2027
+• Tourisme et secteurs porteurs : Tourisme : 17,4 millions de visiteurs et 131 MMDH de recettes à fin octobre, cap sur 26 millions en 2030 ; SIAM 2027 : les États-Unis pays à l'honneur, la jeunesse au cœur du programme ; Aquaculture dans le Souss-Massa : un potentiel sous-exploité avec seulement 20 projets sur 250 autorisés
+• Le Maroc et le monde : Maroc-Danemark : énergie, sécurité et investissements scellés par un nouvel accord ; Maroc-ASEAN : une feuille de route pour concrétiser le partenariat commercial ; Blé russe : approvisionnement céréalier marocain sous tension ; Blanchiment de capitaux : le Maroc prépare son évaluation GAFI</description>
+      <itunes:summary>Au programme aujourd'hui : nous commencerons par les finances et les marchés, avec les investissements étrangers du Golfe, la liquidité bancaire et le chantier du dirham numérique. Nous passerons ensuite à l'immobilier et au logement, avec la nouvelle feuille de route du secteur et les enjeux du vieillissement démographique. Puis cap sur le tourisme et les secteurs porteurs, avant de terminer avec le Maroc sur la scène internationale : Danemark, ASEAN, céréales et lutte contre le blanchiment.
+
+Au sommaire :
+• Finances et marchés : IDE : le Golfe bouscule la hiérarchie des investisseurs étrangers au Maroc ; AWB lance un emprunt obligataire d'un milliard de dirhams ; Liquidité bancaire : le déficit se creuse à 142,2 MMDH ; Dirham numérique : le Maroc affine sa stratégie
+• Immobilier et logement : Feuille de route immobilière 2026-2035 : six chantiers pour transformer le secteur ; Transition démographique : le Maroc vieillit, le logement doit s'adapter ; Habitat rural : coup d'accélérateur pour l'aide à l'auto-construction dès janvier 2027
+• Tourisme et secteurs porteurs : Tourisme : 17,4 millions de visiteurs et 131 MMDH de recettes à fin octobre, cap sur 26 millions en 2030 ; SIAM 2027 : les États-Unis pays à l'honneur, la jeunesse au cœur du programme ; Aquaculture dans le Souss-Massa : un potentiel sous-exploité avec seulement 20 projets sur 250 autorisés
+• Le Maroc et le monde : Maroc-Danemark : énergie, sécurité et investissements scellés par un nouvel accord ; Maroc-ASEAN : une feuille de route pour concrétiser le partenariat commercial ; Blé russe : approvisionnement céréalier marocain sous tension ; Blanchiment de capitaux : le Maroc prépare son évaluation GAFI</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-hebdo-2026-12-11.mp3" length="11883428" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-hebdo-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>742</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 11/12/2026 : OCP lève 5 milliards, bilan de Daam Sakane et le Maroc face à l'Europe à l'OMC</title>
       <description>Au programme ce matin : OCP revient en force sur le marché obligataire local avec une levée de fonds de cinq milliards de dirhams. Ensuite, le programme Daam Sakane franchit le cap des cent trente-cinq mille bénéficiaires, un signal fort pour le secteur immobilier. Et enfin, le Maroc monte au créneau à Genève pour défendre ses intérêts face aux nouvelles règles commerciales de l'Union européenne.</description>
@@ -673,17 +696,6 @@
       <guid isPermaLink="false">ecoscope-2026-10-11</guid>
       <pubDate>Sun, 11 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>294</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 10/10/2026 : Discours Royal au Parlement, investissement chinois à Tanger Tech et dirham numérique</title>
-      <description>Au programme ce matin : le Roi Mohammed VI a ouvert la douzième Législature avec un discours ambitieux sur les réformes et la justice sociale. Ensuite, un groupe industriel chinois choisit Tanger Tech plutôt que la Slovaquie pour une usine de cent cinq millions d'euros. Et enfin, Bank Al-Maghrib publie deux documents de travail sur le dirham numérique, une réflexion qui pourrait transformer notre système financier.</description>
-      <itunes:summary>Au programme ce matin : le Roi Mohammed VI a ouvert la douzième Législature avec un discours ambitieux sur les réformes et la justice sociale. Ensuite, un groupe industriel chinois choisit Tanger Tech plutôt que la Slovaquie pour une usine de cent cinq millions d'euros. Et enfin, Bank Al-Maghrib publie deux documents de travail sur le dirham numérique, une réflexion qui pourrait transformer notre système financier.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-10.mp3" length="4548639" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-10</guid>
-      <pubDate>Sat, 10 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>284</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
