@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-12",
+    "date": "2026-12-12",
+    "title": "ÉcoScope — 12/12/2026 : Chute de la Bourse, taux directeur en suspens et bond des renouvelables",
+    "description": "Au programme ce matin : une séance boursière brutale qui a effacé les gains de la semaine en quelques heures. Ensuite, le grand rendez-vous de lundi prochain avec Bank Al-Maghrib, qui doit se prononcer sur son taux directeur. Et enfin, une projection internationale très flatteuse pour le Maroc dans le domaine des énergies renouvelables.",
+    "filename": "ecoscope-2026-12-12.mp3",
+    "bytes": 3981860,
+    "duration": 248
+  },
+  {
     "guid": "ecoscope-hebdo-2026-12-11",
     "date": "2026-12-11",
     "title": "ÉcoScope Hebdo — semaine du 7 au 11 décembre 2026 : Finances et marchés, immobilier et logement, tourisme et ouverture internationale",
@@ -530,15 +539,6 @@
     "description": "Au programme aujourd'hui : la Bourse de Casablanca enchaîne une deuxième semaine consécutive dans le rouge, avec un MASI qui recule encore significativement. Ensuite, l'ONDA accélère les travaux du nouveau terminal de l'aéroport Mohammed V avec plus de 505 millions de dirhams de marchés publics. Et enfin, une bonne nouvelle pour le monde agricole : les barrages marocains affichent un taux de remplissage de 65,51 %, soit le double de l'an dernier, à l'approche de la nouvelle campagne.",
     "filename": "ecoscope-2026-10-12.mp3",
     "bytes": 4706182,
-    "duration": 294
-  },
-  {
-    "guid": "ecoscope-2026-10-11",
-    "date": "2026-10-11",
-    "title": "ÉcoScope — 11/10/2026 : Dirham en baisse, liquidité bancaire sous tension et boom des voitures électrifiées",
-    "description": "Au programme aujourd'hui : le dirham continue de reculer face à l'euro et au dollar, avec des conséquences directes sur le pouvoir d'achat des ménages et le coût des importations. Nous ferons ensuite le point sur la liquidité bancaire, dont le déficit se creuse encore en septembre. Et enfin, bonne nouvelle pour la transition énergétique : les voitures hybrides et électriques représentent désormais près d'une vente sur cinq au Maroc.",
-    "filename": "ecoscope-2026-10-11.mp3",
-    "bytes": 4706210,
     "duration": 294
   }
 ]

@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 11 Dec 2026 18:06:48 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:03:25 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 12/12/2026 : Chute de la Bourse, taux directeur en suspens et bond des renouvelables</title>
+      <description>Au programme ce matin : une séance boursière brutale qui a effacé les gains de la semaine en quelques heures. Ensuite, le grand rendez-vous de lundi prochain avec Bank Al-Maghrib, qui doit se prononcer sur son taux directeur. Et enfin, une projection internationale très flatteuse pour le Maroc dans le domaine des énergies renouvelables.</description>
+      <itunes:summary>Au programme ce matin : une séance boursière brutale qui a effacé les gains de la semaine en quelques heures. Ensuite, le grand rendez-vous de lundi prochain avec Bank Al-Maghrib, qui doit se prononcer sur son taux directeur. Et enfin, une projection internationale très flatteuse pour le Maroc dans le domaine des énergies renouvelables.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-12.mp3" length="3981860" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>248</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope Hebdo — semaine du 7 au 11 décembre 2026 : Finances et marchés, immobilier et logement, tourisme et ouverture internationale</title>
       <description>Au programme aujourd'hui : nous commencerons par les finances et les marchés, avec les investissements étrangers du Golfe, la liquidité bancaire et le chantier du dirham numérique. Nous passerons ensuite à l'immobilier et au logement, avec la nouvelle feuille de route du secteur et les enjeux du vieillissement démographique. Puis cap sur le tourisme et les secteurs porteurs, avant de terminer avec le Maroc sur la scène internationale : Danemark, ASEAN, céréales et lutte contre le blanchiment.
@@ -684,17 +695,6 @@ Au sommaire :
       <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-12.mp3" length="4706182" type="audio/mpeg"/>
       <guid isPermaLink="false">ecoscope-2026-10-12</guid>
       <pubDate>Mon, 12 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>294</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 11/10/2026 : Dirham en baisse, liquidité bancaire sous tension et boom des voitures électrifiées</title>
-      <description>Au programme aujourd'hui : le dirham continue de reculer face à l'euro et au dollar, avec des conséquences directes sur le pouvoir d'achat des ménages et le coût des importations. Nous ferons ensuite le point sur la liquidité bancaire, dont le déficit se creuse encore en septembre. Et enfin, bonne nouvelle pour la transition énergétique : les voitures hybrides et électriques représentent désormais près d'une vente sur cinq au Maroc.</description>
-      <itunes:summary>Au programme aujourd'hui : le dirham continue de reculer face à l'euro et au dollar, avec des conséquences directes sur le pouvoir d'achat des ménages et le coût des importations. Nous ferons ensuite le point sur la liquidité bancaire, dont le déficit se creuse encore en septembre. Et enfin, bonne nouvelle pour la transition énergétique : les voitures hybrides et électriques représentent désormais près d'une vente sur cinq au Maroc.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-11.mp3" length="4706210" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-11</guid>
-      <pubDate>Sun, 11 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>294</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
