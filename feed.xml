@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 12 Dec 2026 07:03:25 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:03:26 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 13/12/2026 : Made in Europe, pêche aux petits pélagiques et financement des startups</title>
+      <description>Au programme aujourd'hui : le Maroc monte au créneau à Genève pour défendre ses exportations face au futur label européen Made in Europe. Ensuite, la pêche des petits pélagiques sera interdite dès le 20 décembre dans plusieurs zones maritimes du littoral national. Et enfin, les grands institutionnels marocains font le point sur leur mobilisation pour financer les startups du Royaume.</description>
+      <itunes:summary>Au programme aujourd'hui : le Maroc monte au créneau à Genève pour défendre ses exportations face au futur label européen Made in Europe. Ensuite, la pêche des petits pélagiques sera interdite dès le 20 décembre dans plusieurs zones maritimes du littoral national. Et enfin, les grands institutionnels marocains font le point sur leur mobilisation pour financer les startups du Royaume.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-13.mp3" length="4261060" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>266</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 12/12/2026 : Chute de la Bourse, taux directeur en suspens et bond des renouvelables</title>
       <description>Au programme ce matin : une séance boursière brutale qui a effacé les gains de la semaine en quelques heures. Ensuite, le grand rendez-vous de lundi prochain avec Bank Al-Maghrib, qui doit se prononcer sur son taux directeur. Et enfin, une projection internationale très flatteuse pour le Maroc dans le domaine des énergies renouvelables.</description>
@@ -685,17 +696,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-13</guid>
       <pubDate>Tue, 13 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>315</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 12/10/2026 : Bourse en recul, nouveau terminal de Mohammed V et barrages au beau fixe</title>
-      <description>Au programme aujourd'hui : la Bourse de Casablanca enchaîne une deuxième semaine consécutive dans le rouge, avec un MASI qui recule encore significativement. Ensuite, l'ONDA accélère les travaux du nouveau terminal de l'aéroport Mohammed V avec plus de 505 millions de dirhams de marchés publics. Et enfin, une bonne nouvelle pour le monde agricole : les barrages marocains affichent un taux de remplissage de 65,51 %, soit le double de l'an dernier, à l'approche de la nouvelle campagne.</description>
-      <itunes:summary>Au programme aujourd'hui : la Bourse de Casablanca enchaîne une deuxième semaine consécutive dans le rouge, avec un MASI qui recule encore significativement. Ensuite, l'ONDA accélère les travaux du nouveau terminal de l'aéroport Mohammed V avec plus de 505 millions de dirhams de marchés publics. Et enfin, une bonne nouvelle pour le monde agricole : les barrages marocains affichent un taux de remplissage de 65,51 %, soit le double de l'an dernier, à l'approche de la nouvelle campagne.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-12.mp3" length="4706182" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-12</guid>
-      <pubDate>Mon, 12 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>294</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
