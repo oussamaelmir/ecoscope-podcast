@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 07:03:18 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:03:32 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 15/12/2026 : Journée nationale de l'Industrie, Conseil des ministres et recettes douanières en hausse</title>
+      <description>Au programme de cet épisode : la Journée nationale de l'Industrie a réuni à Fès les acteurs économiques du pays autour d'un message royal fort sur la souveraineté industrielle. Nous ferons ensuite le point sur le Conseil des ministres présidé lundi par Sa Majesté le Roi Mohammed VI, avec des décisions importantes sur la santé et de nouvelles nominations. Et nous terminerons avec une bonne nouvelle pour les finances publiques : les recettes douanières frôlent les cent milliards de dirhams à fin novembre.</description>
+      <itunes:summary>Au programme de cet épisode : la Journée nationale de l'Industrie a réuni à Fès les acteurs économiques du pays autour d'un message royal fort sur la souveraineté industrielle. Nous ferons ensuite le point sur le Conseil des ministres présidé lundi par Sa Majesté le Roi Mohammed VI, avec des décisions importantes sur la santé et de nouvelles nominations. Et nous terminerons avec une bonne nouvelle pour les finances publiques : les recettes douanières frôlent les cent milliards de dirhams à fin novembre.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-15.mp3" length="4528582" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>282</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 14/12/2026 : Taux directeur en suspens, Forafric dans la défense, le Maroc troisième en Afrique</title>
       <description>Au programme de cet épisode : Bank Al-Maghrib se réunit demain pour trancher sur son taux directeur, et tout indique un statu quo à deux virgule vingt-cinq pour cent. Ensuite, le groupe Forafric opère un virage surprenant vers l'industrie de défense. Et enfin, une étude de S&amp;P Global confirme que seize entreprises marocaines figurent parmi les plus grandes du continent africain.</description>
@@ -685,17 +696,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-15</guid>
       <pubDate>Thu, 15 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>308</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 14/10/2026 : FMI optimiste sur le Maroc, finances publiques en amélioration et COSUMAR lance sa campagne sucrière</title>
-      <description>Au programme aujourd'hui : le FMI confirme une croissance solide pour le Maroc, mais le chômage reste un point de vigilance. Les finances publiques affichent une nette amélioration à fin septembre. Et COSUMAR lance une vaste campagne agricole sur soixante-trois mille hectares pour sécuriser notre production de sucre.</description>
-      <itunes:summary>Au programme aujourd'hui : le FMI confirme une croissance solide pour le Maroc, mais le chômage reste un point de vigilance. Les finances publiques affichent une nette amélioration à fin septembre. Et COSUMAR lance une vaste campagne agricole sur soixante-trois mille hectares pour sécuriser notre production de sucre.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-14.mp3" length="4546584" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-14</guid>
-      <pubDate>Wed, 14 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>284</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

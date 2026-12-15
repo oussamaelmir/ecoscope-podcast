@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-15",
+    "date": "2026-12-15",
+    "title": "ÉcoScope — 15/12/2026 : Journée nationale de l'Industrie, Conseil des ministres et recettes douanières en hausse",
+    "description": "Au programme de cet épisode : la Journée nationale de l'Industrie a réuni à Fès les acteurs économiques du pays autour d'un message royal fort sur la souveraineté industrielle. Nous ferons ensuite le point sur le Conseil des ministres présidé lundi par Sa Majesté le Roi Mohammed VI, avec des décisions importantes sur la santé et de nouvelles nominations. Et nous terminerons avec une bonne nouvelle pour les finances publiques : les recettes douanières frôlent les cent milliards de dirhams à fin novembre.",
+    "filename": "ecoscope-2026-12-15.mp3",
+    "bytes": 4528582,
+    "duration": 282
+  },
+  {
     "guid": "ecoscope-2026-12-14",
     "date": "2026-12-14",
     "title": "ÉcoScope — 14/12/2026 : Taux directeur en suspens, Forafric dans la défense, le Maroc troisième en Afrique",
@@ -531,14 +540,5 @@
     "filename": "ecoscope-2026-10-15.mp3",
     "bytes": 4929818,
     "duration": 308
-  },
-  {
-    "guid": "ecoscope-2026-10-14",
-    "date": "2026-10-14",
-    "title": "ÉcoScope — 14/10/2026 : FMI optimiste sur le Maroc, finances publiques en amélioration et COSUMAR lance sa campagne sucrière",
-    "description": "Au programme aujourd'hui : le FMI confirme une croissance solide pour le Maroc, mais le chômage reste un point de vigilance. Les finances publiques affichent une nette amélioration à fin septembre. Et COSUMAR lance une vaste campagne agricole sur soixante-trois mille hectares pour sécuriser notre production de sucre.",
-    "filename": "ecoscope-2026-10-14.mp3",
-    "bytes": 4546584,
-    "duration": 284
   }
 ]
