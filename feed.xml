@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 15 Dec 2026 07:03:32 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:03:15 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 16/12/2026 : Taux directeur maintenu, emplois perdus et réformes fiscales en vue</title>
+      <description>Au programme ce matin : Bank Al-Maghrib maintient son taux directeur à deux virgule vingt-cinq pour cent et repousse d'un an le passage au ciblage d'inflation. La banque centrale alerte aussi sur la perte de cent soixante-treize mille emplois en un seul trimestre et une facture énergétique en forte hausse. Et enfin, le ministre des Finances Fouzi Lekjaa promet des réformes de l'impôt sur les sociétés et signe un accord de financement massif avec la banque allemande KfW.</description>
+      <itunes:summary>Au programme ce matin : Bank Al-Maghrib maintient son taux directeur à deux virgule vingt-cinq pour cent et repousse d'un an le passage au ciblage d'inflation. La banque centrale alerte aussi sur la perte de cent soixante-treize mille emplois en un seul trimestre et une facture énergétique en forte hausse. Et enfin, le ministre des Finances Fouzi Lekjaa promet des réformes de l'impôt sur les sociétés et signe un accord de financement massif avec la banque allemande KfW.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-16.mp3" length="4234303" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>264</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 15/12/2026 : Journée nationale de l'Industrie, Conseil des ministres et recettes douanières en hausse</title>
       <description>Au programme de cet épisode : la Journée nationale de l'Industrie a réuni à Fès les acteurs économiques du pays autour d'un message royal fort sur la souveraineté industrielle. Nous ferons ensuite le point sur le Conseil des ministres présidé lundi par Sa Majesté le Roi Mohammed VI, avec des décisions importantes sur la santé et de nouvelles nominations. Et nous terminerons avec une bonne nouvelle pour les finances publiques : les recettes douanières frôlent les cent milliards de dirhams à fin novembre.</description>
@@ -685,17 +696,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-16</guid>
       <pubDate>Fri, 16 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>315</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 15/10/2026 : OCP s'empare d'Emaphos, 134 milliards pour le rail et la Bourse sous les 17 000 points</title>
-      <description>Au programme aujourd'hui : OCP prend le contrôle total d'Emaphos et renforce sa maîtrise sur toute la chaîne phosphatière. Ensuite, le Maroc affiche un programme ferroviaire de cent trente-quatre milliards de dirhams et accueille un sommet africain du rail à Rabat. Et enfin, deux signaux forts du marché : Masen lance un grand appel d'offres solaire, pendant que la Bourse de Casablanca enfonce un seuil psychologique. Restez avec moi.</description>
-      <itunes:summary>Au programme aujourd'hui : OCP prend le contrôle total d'Emaphos et renforce sa maîtrise sur toute la chaîne phosphatière. Ensuite, le Maroc affiche un programme ferroviaire de cent trente-quatre milliards de dirhams et accueille un sommet africain du rail à Rabat. Et enfin, deux signaux forts du marché : Masen lance un grand appel d'offres solaire, pendant que la Bourse de Casablanca enfonce un seuil psychologique. Restez avec moi.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-15.mp3" length="4929818" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-15</guid>
-      <pubDate>Thu, 15 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>308</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

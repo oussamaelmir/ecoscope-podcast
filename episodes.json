@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-16",
+    "date": "2026-12-16",
+    "title": "ÉcoScope — 16/12/2026 : Taux directeur maintenu, emplois perdus et réformes fiscales en vue",
+    "description": "Au programme ce matin : Bank Al-Maghrib maintient son taux directeur à deux virgule vingt-cinq pour cent et repousse d'un an le passage au ciblage d'inflation. La banque centrale alerte aussi sur la perte de cent soixante-treize mille emplois en un seul trimestre et une facture énergétique en forte hausse. Et enfin, le ministre des Finances Fouzi Lekjaa promet des réformes de l'impôt sur les sociétés et signe un accord de financement massif avec la banque allemande KfW.",
+    "filename": "ecoscope-2026-12-16.mp3",
+    "bytes": 4234303,
+    "duration": 264
+  },
+  {
     "guid": "ecoscope-2026-12-15",
     "date": "2026-12-15",
     "title": "ÉcoScope — 15/12/2026 : Journée nationale de l'Industrie, Conseil des ministres et recettes douanières en hausse",
@@ -531,14 +540,5 @@
     "filename": "ecoscope-2026-10-16.mp3",
     "bytes": 5053526,
     "duration": 315
-  },
-  {
-    "guid": "ecoscope-2026-10-15",
-    "date": "2026-10-15",
-    "title": "ÉcoScope — 15/10/2026 : OCP s'empare d'Emaphos, 134 milliards pour le rail et la Bourse sous les 17 000 points",
-    "description": "Au programme aujourd'hui : OCP prend le contrôle total d'Emaphos et renforce sa maîtrise sur toute la chaîne phosphatière. Ensuite, le Maroc affiche un programme ferroviaire de cent trente-quatre milliards de dirhams et accueille un sommet africain du rail à Rabat. Et enfin, deux signaux forts du marché : Masen lance un grand appel d'offres solaire, pendant que la Bourse de Casablanca enfonce un seuil psychologique. Restez avec moi.",
-    "filename": "ecoscope-2026-10-15.mp3",
-    "bytes": 4929818,
-    "duration": 308
   }
 ]
