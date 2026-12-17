@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 07:03:15 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:03:32 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 17/12/2026 : LF 2027 et investissement privé, retraites revalorisées, Aradei Capital rachète AnfaPlace Mall</title>
+      <description>Au programme ce matin : le patronat et le ministre des Finances se retrouvent autour d'une même ambition pour relancer l'investissement privé dans la prochaine loi de finances. Ensuite, une avancée concrète pour des centaines de milliers de retraités et de veuves, avec des pensions revalorisées adoptées à l'unanimité. Et enfin, une opération majeure dans l'immobilier commercial à Casablanca : Aradei Capital s'apprête à mettre la main sur AnfaPlace Mall.</description>
+      <itunes:summary>Au programme ce matin : le patronat et le ministre des Finances se retrouvent autour d'une même ambition pour relancer l'investissement privé dans la prochaine loi de finances. Ensuite, une avancée concrète pour des centaines de milliers de retraités et de veuves, avec des pensions revalorisées adoptées à l'unanimité. Et enfin, une opération majeure dans l'immobilier commercial à Casablanca : Aradei Capital s'apprête à mettre la main sur AnfaPlace Mall.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-17.mp3" length="4404878" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>275</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 16/12/2026 : Taux directeur maintenu, emplois perdus et réformes fiscales en vue</title>
       <description>Au programme ce matin : Bank Al-Maghrib maintient son taux directeur à deux virgule vingt-cinq pour cent et repousse d'un an le passage au ciblage d'inflation. La banque centrale alerte aussi sur la perte de cent soixante-treize mille emplois en un seul trimestre et une facture énergétique en forte hausse. Et enfin, le ministre des Finances Fouzi Lekjaa promet des réformes de l'impôt sur les sociétés et signe un accord de financement massif avec la banque allemande KfW.</description>
@@ -685,17 +696,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-17</guid>
       <pubDate>Sat, 17 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>284</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 16/10/2026 : Pouvoir d'achat en berne, commerce extérieur contrasté et Gigafactory à Kénitra</title>
-      <description>Au programme ce matin : une enquête du Haut-Commissariat au Plan qui révèle à quel point les ménages marocains peinent à joindre les deux bouts. Ensuite, un bilan contrasté du commerce extérieur, avec un secteur automobile toujours champion à l'export mais un déficit vis-à-vis du reste du monde qui continue de se creuser. Et enfin, une très bonne nouvelle industrielle : la Gigafactory de batteries de Kénitra vient de franchir une étape décisive, et ce en un temps record.</description>
-      <itunes:summary>Au programme ce matin : une enquête du Haut-Commissariat au Plan qui révèle à quel point les ménages marocains peinent à joindre les deux bouts. Ensuite, un bilan contrasté du commerce extérieur, avec un secteur automobile toujours champion à l'export mais un déficit vis-à-vis du reste du monde qui continue de se creuser. Et enfin, une très bonne nouvelle industrielle : la Gigafactory de batteries de Kénitra vient de franchir une étape décisive, et ce en un temps record.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-16.mp3" length="5053526" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-16</guid>
-      <pubDate>Fri, 16 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>315</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
