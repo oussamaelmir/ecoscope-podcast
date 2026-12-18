@@ -26,7 +26,30 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 18 Dec 2026 07:03:43 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:07:32 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope Hebdo — semaine du 14 au 18 décembre 2026 : Finances publiques et dette, industrie et ports, tourisme et souveraineté alimentaire</title>
+      <description>Au programme aujourd'hui : on commence par les finances publiques et la dette, avec des prêts internationaux importants et ce que le projet de loi de finances 2027 réserve à la fonction publique. On enchaîne sur l'industrie et le commerce extérieur, avec la réorganisation des ports et les nouvelles opportunités côté exportations. On fait ensuite le point sur la politique monétaire et les marchés financiers. Et on termine par le tourisme, l'agriculture et la question de la souveraineté alimentaire.
+
+Au sommaire :
+• Finances publiques et dette : Prêt de 567 M$ du Fonds monétaire arabe pour soutenir la balance des paiements ; BAD-Maroc : près d'un milliard d'euros de financements en 2026, plus de 5 mds en cinq ans ; Dette extérieure : 486,5 mds DH de service attendus entre 2026 et 2035 ; PLF 2027 : explosion des recrutements publics, l'Intérieur grand gagnant
+• Industrie, compétitivité et commerce : MACF européen : la décarbonation devient un impératif de compétitivité pour l'industrie marocaine ; Réorganisation du portefeuille portuaire : l'État transfère Marsa Maroc, Tanger Med et Nador West Med à TMSA Holding ; Accord Maroc-Royaume-Uni : les quotas de tomates triplés, les clémentines libéralisées ; Textile : l'AMITH pose les jalons d'une vision stratégique à horizon 2035
+• Politique monétaire et marchés : Après le statu quo de BAM, les experts penchent pour un maintien à 2,25 % au moins au S1 2027 ; AMMC : 99,7 mds DH de levées de capitaux en dix mois, levées boursières en cadence soutenue ; Sothema finalise l'acquisition de Ramo Pharm ; Aradei Capital sur le point d'acquérir AnfaPlace Mall
+• Tourisme, agriculture et souveraineté alimentaire : ONMT vise 21,8 millions d'arrivées en 2027 ; Marrakech-Safi lorgne le top 30 mondial ; Souveraineté alimentaire : atouts réels, maîtrise insuffisante ; Stress hydrique : le Maroc vise 1,8 milliard de m³ dessalés par an d'ici 2031</description>
+      <itunes:summary>Au programme aujourd'hui : on commence par les finances publiques et la dette, avec des prêts internationaux importants et ce que le projet de loi de finances 2027 réserve à la fonction publique. On enchaîne sur l'industrie et le commerce extérieur, avec la réorganisation des ports et les nouvelles opportunités côté exportations. On fait ensuite le point sur la politique monétaire et les marchés financiers. Et on termine par le tourisme, l'agriculture et la question de la souveraineté alimentaire.
+
+Au sommaire :
+• Finances publiques et dette : Prêt de 567 M$ du Fonds monétaire arabe pour soutenir la balance des paiements ; BAD-Maroc : près d'un milliard d'euros de financements en 2026, plus de 5 mds en cinq ans ; Dette extérieure : 486,5 mds DH de service attendus entre 2026 et 2035 ; PLF 2027 : explosion des recrutements publics, l'Intérieur grand gagnant
+• Industrie, compétitivité et commerce : MACF européen : la décarbonation devient un impératif de compétitivité pour l'industrie marocaine ; Réorganisation du portefeuille portuaire : l'État transfère Marsa Maroc, Tanger Med et Nador West Med à TMSA Holding ; Accord Maroc-Royaume-Uni : les quotas de tomates triplés, les clémentines libéralisées ; Textile : l'AMITH pose les jalons d'une vision stratégique à horizon 2035
+• Politique monétaire et marchés : Après le statu quo de BAM, les experts penchent pour un maintien à 2,25 % au moins au S1 2027 ; AMMC : 99,7 mds DH de levées de capitaux en dix mois, levées boursières en cadence soutenue ; Sothema finalise l'acquisition de Ramo Pharm ; Aradei Capital sur le point d'acquérir AnfaPlace Mall
+• Tourisme, agriculture et souveraineté alimentaire : ONMT vise 21,8 millions d'arrivées en 2027 ; Marrakech-Safi lorgne le top 30 mondial ; Souveraineté alimentaire : atouts réels, maîtrise insuffisante ; Stress hydrique : le Maroc vise 1,8 milliard de m³ dessalés par an d'ici 2031</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-hebdo-2026-12-18.mp3" length="12958011" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-hebdo-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>809</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 18/12/2026 : CDG cède à CIH Bank, décrets fiscaux Mondial 2030, et ambitions touristiques de la SMIT</title>
       <description>Au programme aujourd'hui : une opération majeure dans le secteur financier, avec la CDG qui finalise la cession de deux de ses filiales à CIH Bank. Côté fiscal, le gouvernement adopte des décrets clés pour préparer le Mondial 2030 et appliquer les mesures de la loi de finances 2027. Et enfin, la SMIT affiche ses ambitions pour le tourisme marocain avec un objectif de plus de cinquante milliards de dirhams d'investissements d'ici 2031.</description>
@@ -685,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-22</guid>
       <pubDate>Thu, 22 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>327</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 21/10/2026 : Réforme de l'IR, boom du tourisme et vote du programme gouvernemental</title>
-      <description>Au programme ce matin : une réforme de l'impôt sur le revenu qui promet un allègement fiscal historique pour des millions de salariés. Ensuite, le tourisme confirme son statut de moteur de l'économie nationale avec des chiffres records en 2025. Et enfin, le programme gouvernemental d'El Mansouri passe demain devant la Chambre des représentants — mais ses ambitions sociales soulèvent déjà des questions sur les finances publiques.</description>
-      <itunes:summary>Au programme ce matin : une réforme de l'impôt sur le revenu qui promet un allègement fiscal historique pour des millions de salariés. Ensuite, le tourisme confirme son statut de moteur de l'économie nationale avec des chiffres records en 2025. Et enfin, le programme gouvernemental d'El Mansouri passe demain devant la Chambre des représentants — mais ses ambitions sociales soulèvent déjà des questions sur les finances publiques.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-21.mp3" length="4927700" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>307</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
