@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 07:03:32 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:03:43 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 18/12/2026 : CDG cède à CIH Bank, décrets fiscaux Mondial 2030, et ambitions touristiques de la SMIT</title>
+      <description>Au programme aujourd'hui : une opération majeure dans le secteur financier, avec la CDG qui finalise la cession de deux de ses filiales à CIH Bank. Côté fiscal, le gouvernement adopte des décrets clés pour préparer le Mondial 2030 et appliquer les mesures de la loi de finances 2027. Et enfin, la SMIT affiche ses ambitions pour le tourisme marocain avec un objectif de plus de cinquante milliards de dirhams d'investissements d'ici 2031.</description>
+      <itunes:summary>Au programme aujourd'hui : une opération majeure dans le secteur financier, avec la CDG qui finalise la cession de deux de ses filiales à CIH Bank. Côté fiscal, le gouvernement adopte des décrets clés pour préparer le Mondial 2030 et appliquer les mesures de la loi de finances 2027. Et enfin, la SMIT affiche ses ambitions pour le tourisme marocain avec un objectif de plus de cinquante milliards de dirhams d'investissements d'ici 2031.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-18.mp3" length="4620955" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>288</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 17/12/2026 : LF 2027 et investissement privé, retraites revalorisées, Aradei Capital rachète AnfaPlace Mall</title>
       <description>Au programme ce matin : le patronat et le ministre des Finances se retrouvent autour d'une même ambition pour relancer l'investissement privé dans la prochaine loi de finances. Ensuite, une avancée concrète pour des centaines de milliers de retraités et de veuves, avec des pensions revalorisées adoptées à l'unanimité. Et enfin, une opération majeure dans l'immobilier commercial à Casablanca : Aradei Capital s'apprête à mettre la main sur AnfaPlace Mall.</description>
@@ -685,17 +696,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-21</guid>
       <pubDate>Wed, 21 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>307</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 17/10/2026 : Nouveau gouvernement El Mansouri, Conseil de la concurrence et tensions obligataires</title>
-      <description>Au programme ce matin : la composition du nouveau gouvernement conduit par Fatima Ezzahra El Mansouri, avec un focus sur les ministres économiques qui vont piloter les grandes politiques du pays. Puis nous regarderons de près le rapport annuel du Conseil de la concurrence, qui tire la sonnette d'alarme sur les marchés des hydrocarbures, du ciment et de l'acier. Et enfin, nous ferons le point sur les tensions qui s'intensifient sur le marché obligataire marocain.</description>
-      <itunes:summary>Au programme ce matin : la composition du nouveau gouvernement conduit par Fatima Ezzahra El Mansouri, avec un focus sur les ministres économiques qui vont piloter les grandes politiques du pays. Puis nous regarderons de près le rapport annuel du Conseil de la concurrence, qui tire la sonnette d'alarme sur les marchés des hydrocarbures, du ciment et de l'acier. Et enfin, nous ferons le point sur les tensions qui s'intensifient sur le marché obligataire marocain.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-17.mp3" length="4550309" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-17</guid>
-      <pubDate>Sat, 17 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>284</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
