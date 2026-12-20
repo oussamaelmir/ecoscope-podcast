@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sat, 19 Dec 2026 07:03:32 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:03:36 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 20/12/2026 : Concentration des recettes publiques, financement des infrastructures et nouveaux partenariats internationaux</title>
+      <description>Au menu aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État à trois établissements publics seulement. Nous verrons ensuite que le Maroc s'impose comme l'un des premiers bénéficiaires africains des financements multilatéraux pour ses infrastructures. Et pour finir, deux bonnes nouvelles sur le front des partenariats internationaux : une nouvelle liaison aérienne vers Dublin et un renforcement des liens économiques avec la Jordanie.</description>
+      <itunes:summary>Au menu aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État à trois établissements publics seulement. Nous verrons ensuite que le Maroc s'impose comme l'un des premiers bénéficiaires africains des financements multilatéraux pour ses infrastructures. Et pour finir, deux bonnes nouvelles sur le front des partenariats internationaux : une nouvelle liaison aérienne vers Dublin et un renforcement des liens économiques avec la Jordanie.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-20.mp3" length="4827471" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>301</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 19/12/2026 : Bourse de Casablanca, supervision bancaire arabe et fiscalité de la LF 2027</title>
       <description>Au programme de cet épisode : la Bourse de Casablanca signe un accord historique avec deux places africaines pour mobiliser l'épargne du continent. Ensuite, les banquiers centraux arabes se réunissent à Rabat pour repenser la supervision bancaire face aux risques d'aujourd'hui. Et enfin, la loi de finances 2027 affine la fiscalité du recyclage et étend les obligations de transparence aux petites filiales étrangères.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-24</guid>
       <pubDate>Sat, 24 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>322</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 23/10/2026 : BAD, entreprises publiques et IPO Jet Energy</title>
-      <description>Au programme aujourd'hui : la Banque africaine de développement débloque près de cinq cents millions de dollars pour accélérer les réformes structurelles du Maroc. Les entreprises publiques affichent un bénéfice record en 2024, porté par l'OCP et le redressement de l'ONEE. Et enfin, Jet Energy s'apprête à faire son entrée à la Bourse de Casablanca, avec une fourchette de prix déjà annoncée. Commençons.</description>
-      <itunes:summary>Au programme aujourd'hui : la Banque africaine de développement débloque près de cinq cents millions de dollars pour accélérer les réformes structurelles du Maroc. Les entreprises publiques affichent un bénéfice record en 2024, porté par l'OCP et le redressement de l'ONEE. Et enfin, Jet Energy s'apprête à faire son entrée à la Bourse de Casablanca, avec une fourchette de prix déjà annoncée. Commençons.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-23.mp3" length="4754615" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-23</guid>
-      <pubDate>Fri, 23 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>297</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

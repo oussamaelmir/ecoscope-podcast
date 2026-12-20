@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-20",
+    "date": "2026-12-20",
+    "title": "ÉcoScope — 20/12/2026 : Concentration des recettes publiques, financement des infrastructures et nouveaux partenariats internationaux",
+    "description": "Au menu aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État à trois établissements publics seulement. Nous verrons ensuite que le Maroc s'impose comme l'un des premiers bénéficiaires africains des financements multilatéraux pour ses infrastructures. Et pour finir, deux bonnes nouvelles sur le front des partenariats internationaux : une nouvelle liaison aérienne vers Dublin et un renforcement des liens économiques avec la Jordanie.",
+    "filename": "ecoscope-2026-12-20.mp3",
+    "bytes": 4827471,
+    "duration": 301
+  },
+  {
     "guid": "ecoscope-2026-12-19",
     "date": "2026-12-19",
     "title": "ÉcoScope — 19/12/2026 : Bourse de Casablanca, supervision bancaire arabe et fiscalité de la LF 2027",
@@ -533,14 +542,5 @@
     "filename": "ecoscope-2026-10-24.mp3",
     "bytes": 5167581,
     "duration": 322
-  },
-  {
-    "guid": "ecoscope-2026-10-23",
-    "date": "2026-10-23",
-    "title": "ÉcoScope — 23/10/2026 : BAD, entreprises publiques et IPO Jet Energy",
-    "description": "Au programme aujourd'hui : la Banque africaine de développement débloque près de cinq cents millions de dollars pour accélérer les réformes structurelles du Maroc. Les entreprises publiques affichent un bénéfice record en 2024, porté par l'OCP et le redressement de l'ONEE. Et enfin, Jet Energy s'apprête à faire son entrée à la Bourse de Casablanca, avec une fourchette de prix déjà annoncée. Commençons.",
-    "filename": "ecoscope-2026-10-23.mp3",
-    "bytes": 4754615,
-    "duration": 297
   }
 ]
