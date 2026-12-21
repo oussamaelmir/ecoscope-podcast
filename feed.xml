@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 20 Dec 2026 07:03:36 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:03:14 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 21/12/2026 : BAM reporte son ciblage de l'inflation, le Maroc reste accro au charbon, et le nouveau gouvernement renoue avec les syndicats</title>
+      <description>Au programme de cet épisode : Bank Al-Maghrib repousse officiellement d'un an son passage au ciblage de l'inflation, et explique pourquoi. Ensuite, un rapport international confirme que le Maroc restera fortement dépendant du charbon jusqu'en 2031, malgré ses ambitions vertes. Et enfin, le nouveau gouvernement entame ses premiers contacts avec les syndicats, dans un style très familier.</description>
+      <itunes:summary>Au programme de cet épisode : Bank Al-Maghrib repousse officiellement d'un an son passage au ciblage de l'inflation, et explique pourquoi. Ensuite, un rapport international confirme que le Maroc restera fortement dépendant du charbon jusqu'en 2031, malgré ses ambitions vertes. Et enfin, le nouveau gouvernement entame ses premiers contacts avec les syndicats, dans un style très familier.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-21.mp3" length="4091889" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>255</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 20/12/2026 : Concentration des recettes publiques, financement des infrastructures et nouveaux partenariats internationaux</title>
       <description>Au menu aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État à trois établissements publics seulement. Nous verrons ensuite que le Maroc s'impose comme l'un des premiers bénéficiaires africains des financements multilatéraux pour ses infrastructures. Et pour finir, deux bonnes nouvelles sur le front des partenariats internationaux : une nouvelle liaison aérienne vers Dublin et un renforcement des liens économiques avec la Jordanie.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-25</guid>
       <pubDate>Sun, 25 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>297</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 24/10/2026 : PLF 2027, réforme bancaire et financement du Mondial 2030</title>
-      <description>Au programme ce matin : le projet de loi de finances 2027 vient d'être présenté au Parlement, avec des mesures concrètes sur vos impôts et sur le prix de la viande. Ensuite, Bank Al-Maghrib franchit une étape importante pour moderniser la réglementation bancaire. Et enfin, on vous explique comment l'État compte financer les grandes infrastructures du Mondial 2030 sans alourdir sa dette.</description>
-      <itunes:summary>Au programme ce matin : le projet de loi de finances 2027 vient d'être présenté au Parlement, avec des mesures concrètes sur vos impôts et sur le prix de la viande. Ensuite, Bank Al-Maghrib franchit une étape importante pour moderniser la réglementation bancaire. Et enfin, on vous explique comment l'État compte financer les grandes infrastructures du Mondial 2030 sans alourdir sa dette.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-24.mp3" length="5167581" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-24</guid>
-      <pubDate>Sat, 24 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>322</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
