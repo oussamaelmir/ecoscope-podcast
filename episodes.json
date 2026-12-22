@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-22",
+    "date": "2026-12-22",
+    "title": "ÉcoScope — 22/12/2026 : Pouvoir d'achat, accord agricole Maroc-Royaume-Uni et records du tourisme",
+    "description": "Au programme aujourd'hui : la cheffe du gouvernement fait le point devant le Parlement sur les mesures anti-inflation, avec des résultats déjà visibles sur les prix. Ensuite, le Maroc et le Royaume-Uni concluent un accord commercial majeur pour les fruits et légumes marocains. Et enfin, le tourisme et le trafic aérien frôlent des records historiques à quelques jours de la fin de l'année.",
+    "filename": "ecoscope-2026-12-22.mp3",
+    "bytes": 4133581,
+    "duration": 258
+  },
+  {
     "guid": "ecoscope-2026-12-21",
     "date": "2026-12-21",
     "title": "ÉcoScope — 21/12/2026 : BAM reporte son ciblage de l'inflation, le Maroc reste accro au charbon, et le nouveau gouvernement renoue avec les syndicats",
@@ -533,14 +542,5 @@
     "filename": "ecoscope-2026-10-26.mp3",
     "bytes": 4851194,
     "duration": 303
-  },
-  {
-    "guid": "ecoscope-2026-10-25",
-    "date": "2026-10-25",
-    "title": "ÉcoScope — 25/10/2026 : PLF 2027, fiscalité Mondial 2030 et paiements numériques en plein essor",
-    "description": "Au programme aujourd'hui : le projet de loi de finances 2027 affiche des ambitions colossales en matière d'investissement public et de création de postes budgétaires. Toujours dans ce PLF, deux mesures fiscales retiennent l'attention — un régime dérogatoire pour la Coupe du monde 2030 et une taxe alourdie sur les véhicules de luxe. Et enfin, Bank Al-Maghrib confirme que les Marocains paient de plus en plus vite et de plus en plus souvent en numérique.",
-    "filename": "ecoscope-2026-10-25.mp3",
-    "bytes": 4752997,
-    "duration": 297
   }
 ]

@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 07:03:14 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:03:40 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 22/12/2026 : Pouvoir d'achat, accord agricole Maroc-Royaume-Uni et records du tourisme</title>
+      <description>Au programme aujourd'hui : la cheffe du gouvernement fait le point devant le Parlement sur les mesures anti-inflation, avec des résultats déjà visibles sur les prix. Ensuite, le Maroc et le Royaume-Uni concluent un accord commercial majeur pour les fruits et légumes marocains. Et enfin, le tourisme et le trafic aérien frôlent des records historiques à quelques jours de la fin de l'année.</description>
+      <itunes:summary>Au programme aujourd'hui : la cheffe du gouvernement fait le point devant le Parlement sur les mesures anti-inflation, avec des résultats déjà visibles sur les prix. Ensuite, le Maroc et le Royaume-Uni concluent un accord commercial majeur pour les fruits et légumes marocains. Et enfin, le tourisme et le trafic aérien frôlent des records historiques à quelques jours de la fin de l'année.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-22.mp3" length="4133581" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>258</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 21/12/2026 : BAM reporte son ciblage de l'inflation, le Maroc reste accro au charbon, et le nouveau gouvernement renoue avec les syndicats</title>
       <description>Au programme de cet épisode : Bank Al-Maghrib repousse officiellement d'un an son passage au ciblage de l'inflation, et explique pourquoi. Ensuite, un rapport international confirme que le Maroc restera fortement dépendant du charbon jusqu'en 2031, malgré ses ambitions vertes. Et enfin, le nouveau gouvernement entame ses premiers contacts avec les syndicats, dans un style très familier.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-26</guid>
       <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>303</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 25/10/2026 : PLF 2027, fiscalité Mondial 2030 et paiements numériques en plein essor</title>
-      <description>Au programme aujourd'hui : le projet de loi de finances 2027 affiche des ambitions colossales en matière d'investissement public et de création de postes budgétaires. Toujours dans ce PLF, deux mesures fiscales retiennent l'attention — un régime dérogatoire pour la Coupe du monde 2030 et une taxe alourdie sur les véhicules de luxe. Et enfin, Bank Al-Maghrib confirme que les Marocains paient de plus en plus vite et de plus en plus souvent en numérique.</description>
-      <itunes:summary>Au programme aujourd'hui : le projet de loi de finances 2027 affiche des ambitions colossales en matière d'investissement public et de création de postes budgétaires. Toujours dans ce PLF, deux mesures fiscales retiennent l'attention — un régime dérogatoire pour la Coupe du monde 2030 et une taxe alourdie sur les véhicules de luxe. Et enfin, Bank Al-Maghrib confirme que les Marocains paient de plus en plus vite et de plus en plus souvent en numérique.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-25.mp3" length="4752997" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-25</guid>
-      <pubDate>Sun, 25 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>297</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
