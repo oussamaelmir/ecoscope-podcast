@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 22 Dec 2026 07:03:40 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:04:03 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 23/12/2026 : Cour des comptes, Maroc Telecom–Dataprotect et nouveau régime CFC</title>
+      <description>Au programme aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État aux financements innovants, alors que le Maroc s'apprête à tourner la page de ce mécanisme. Ensuite, Maroc Telecom passe à la vitesse supérieure dans la cybersécurité en annonçant le rachat de Dataprotect. Et enfin, l'Office des changes offre de nouvelles libertés aux entreprises installées à Casablanca Finance City.</description>
+      <itunes:summary>Au programme aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État aux financements innovants, alors que le Maroc s'apprête à tourner la page de ce mécanisme. Ensuite, Maroc Telecom passe à la vitesse supérieure dans la cybersécurité en annonçant le rachat de Dataprotect. Et enfin, l'Office des changes offre de nouvelles libertés aux entreprises installées à Casablanca Finance City.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-23.mp3" length="4436591" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 22/12/2026 : Pouvoir d'achat, accord agricole Maroc-Royaume-Uni et records du tourisme</title>
       <description>Au programme aujourd'hui : la cheffe du gouvernement fait le point devant le Parlement sur les mesures anti-inflation, avec des résultats déjà visibles sur les prix. Ensuite, le Maroc et le Royaume-Uni concluent un accord commercial majeur pour les fruits et légumes marocains. Et enfin, le tourisme et le trafic aérien frôlent des records historiques à quelques jours de la fin de l'année.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>312</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 26/10/2026 : PLF 2027, commerce extérieur et financement hydrique de l'ONEE</title>
-      <description>Au programme aujourd'hui : le projet de loi de finances 2027 confirme le maintien des subventions sur les produits de base et relance une mesure pour faire entrer l'économie informelle dans le circuit officiel. Côté échanges extérieurs, les exportations progressent mais le déficit commercial se creuse. Et enfin, la Banque européenne d'investissement s'apprête à injecter cent trente millions d'euros pour moderniser les infrastructures en eau de l'ONEE.</description>
-      <itunes:summary>Au programme aujourd'hui : le projet de loi de finances 2027 confirme le maintien des subventions sur les produits de base et relance une mesure pour faire entrer l'économie informelle dans le circuit officiel. Côté échanges extérieurs, les exportations progressent mais le déficit commercial se creuse. Et enfin, la Banque européenne d'investissement s'apprête à injecter cent trente millions d'euros pour moderniser les infrastructures en eau de l'ONEE.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-26.mp3" length="4851194" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>303</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
