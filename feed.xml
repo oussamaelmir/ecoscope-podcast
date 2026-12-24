@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 23 Dec 2026 07:04:03 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:03:27 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 24/12/2026 : Réforme des retraites, Maroc Telecom au Bénin et programme OEA</title>
+      <description>Au programme de cet épisode : une réforme historique des retraites adoptée à l'unanimité par le Parlement, avec un effort budgétaire massif dès 2027 pour des millions de bénéficiaires. Ensuite, Maroc Telecom frappe fort en Afrique en s'emparant d'un opérateur béninois pour devenir numéro un au Bénin. Et enfin, le Maroc lance un programme national pour simplifier et accélérer ses opérations de commerce extérieur.</description>
+      <itunes:summary>Au programme de cet épisode : une réforme historique des retraites adoptée à l'unanimité par le Parlement, avec un effort budgétaire massif dès 2027 pour des millions de bénéficiaires. Ensuite, Maroc Telecom frappe fort en Afrique en s'emparant d'un opérateur béninois pour devenir numéro un au Bénin. Et enfin, le Maroc lance un programme national pour simplifier et accélérer ses opérations de commerce extérieur.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-24.mp3" length="4256021" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>265</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 23/12/2026 : Cour des comptes, Maroc Telecom–Dataprotect et nouveau régime CFC</title>
       <description>Au programme aujourd'hui : la Cour des comptes tire la sonnette d'alarme sur la dépendance du budget de l'État aux financements innovants, alors que le Maroc s'apprête à tourner la page de ce mécanisme. Ensuite, Maroc Telecom passe à la vitesse supérieure dans la cybersécurité en annonçant le rachat de Dataprotect. Et enfin, l'Office des changes offre de nouvelles libertés aux entreprises installées à Casablanca Finance City.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-28</guid>
       <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>330</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 27/10/2026 : FM6I, prévisions FMI et Maroc Telecom</title>
-      <description>Au programme aujourd'hui : le Fonds Mohammed VI pour l'Investissement signe un accord colossal dans l'eau et l'énergie, avec près de cent trente milliards de dirhams de projets à la clé. Ensuite, le FMI revoit à la baisse ses prévisions de croissance pour le Maroc, un signal qui mérite qu'on s'y arrête. Et enfin, Maroc Telecom affiche de solides résultats à fin septembre, avec un chiffre d'affaires consolidé en hausse de cinq virgule un pour cent.</description>
-      <itunes:summary>Au programme aujourd'hui : le Fonds Mohammed VI pour l'Investissement signe un accord colossal dans l'eau et l'énergie, avec près de cent trente milliards de dirhams de projets à la clé. Ensuite, le FMI revoit à la baisse ses prévisions de croissance pour le Maroc, un signal qui mérite qu'on s'y arrête. Et enfin, Maroc Telecom affiche de solides résultats à fin septembre, avec un chiffre d'affaires consolidé en hausse de cinq virgule un pour cent.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-27.mp3" length="5008714" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>312</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
