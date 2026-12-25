@@ -26,7 +26,30 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 07:20:10 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:09:04 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope Hebdo — semaine du 21 au 25 décembre 2026 : Finances publiques, entreprises et marchés, maroc et le monde</title>
+      <description>Au programme aujourd'hui : d'abord, les finances publiques et les marchés, avec la commande publique, les bons du Trésor et les excédents des collectivités territoriales. Ensuite, le monde des entreprises, entre une introduction en bourse record, un rachat dans l'agroalimentaire, le défi du textile et un mouvement stratégique dans la cybersécurité. On parlera aussi d'énergie, d'infrastructure et du grand chantier de Benslimane. Et enfin, le Maroc et le monde, entre attractivité, commerce extérieur, diplomatie économique et paiement électronique.
+
+Au sommaire :
+• Finances publiques et marchés : Commande publique : l'État concentre 69 % des marchés et les régions se rééquilibrent ; Bons du Trésor : fin d'année sous signe de détente, le Trésor n'a levé que 30 MDH ; Collectivités territoriales : excédent global de 7,52 MMDH à fin novembre
+• Entreprises et marchés : IPO Watec : sursouscrite 45 fois, une introduction record à la Bourse de Casablanca ; Wilmar rachète la part de Cosumar dans Wilmaco pour 107 MDH ; Textile : l'industrie marocaine cherche à sortir de la sous-traitance et à se faire un nom ; Maroc Telecom acquiert Dataprotect et se renforce dans la cybersécurité
+• Énergie, industrie et infrastructure : Souveraineté énergétique : la dépendance du Maroc quasi inchangée depuis 2009 malgré les EnR ; Grand Stade Hassan II et Mondial 2030 : le pôle économique de Benslimane prend forme ; SRM : plus de 10 milliards de DH investis dans l'eau et l'énergie à Souss-Massa et Dakhla
+• Le Maroc et le monde : Attractivité : le Maroc parmi les destinations les plus prometteuses pour les investisseurs japonais en Afrique ; Commerce Maroc-Espagne : déficit creusé de 14,8 % à fin octobre, et l'Italie lorgne trois filières stratégiques ; Diplomatie économique : Israël nomme son premier ambassadeur au Maroc et l'AMMC scelle un accord avec son homologue émirati ; Paiement électronique : Apple Pay, Google Pay et Samsung Pay accessibles aux e-commerçants marocains</description>
+      <itunes:summary>Au programme aujourd'hui : d'abord, les finances publiques et les marchés, avec la commande publique, les bons du Trésor et les excédents des collectivités territoriales. Ensuite, le monde des entreprises, entre une introduction en bourse record, un rachat dans l'agroalimentaire, le défi du textile et un mouvement stratégique dans la cybersécurité. On parlera aussi d'énergie, d'infrastructure et du grand chantier de Benslimane. Et enfin, le Maroc et le monde, entre attractivité, commerce extérieur, diplomatie économique et paiement électronique.
+
+Au sommaire :
+• Finances publiques et marchés : Commande publique : l'État concentre 69 % des marchés et les régions se rééquilibrent ; Bons du Trésor : fin d'année sous signe de détente, le Trésor n'a levé que 30 MDH ; Collectivités territoriales : excédent global de 7,52 MMDH à fin novembre
+• Entreprises et marchés : IPO Watec : sursouscrite 45 fois, une introduction record à la Bourse de Casablanca ; Wilmar rachète la part de Cosumar dans Wilmaco pour 107 MDH ; Textile : l'industrie marocaine cherche à sortir de la sous-traitance et à se faire un nom ; Maroc Telecom acquiert Dataprotect et se renforce dans la cybersécurité
+• Énergie, industrie et infrastructure : Souveraineté énergétique : la dépendance du Maroc quasi inchangée depuis 2009 malgré les EnR ; Grand Stade Hassan II et Mondial 2030 : le pôle économique de Benslimane prend forme ; SRM : plus de 10 milliards de DH investis dans l'eau et l'énergie à Souss-Massa et Dakhla
+• Le Maroc et le monde : Attractivité : le Maroc parmi les destinations les plus prometteuses pour les investisseurs japonais en Afrique ; Commerce Maroc-Espagne : déficit creusé de 14,8 % à fin octobre, et l'Italie lorgne trois filières stratégiques ; Diplomatie économique : Israël nomme son premier ambassadeur au Maroc et l'AMMC scelle un accord avec son homologue émirati ; Paiement électronique : Apple Pay, Google Pay et Samsung Pay accessibles aux e-commerçants marocains</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-hebdo-2026-12-25.mp3" length="12073144" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-hebdo-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 +0100</pubDate>
+      <itunes:duration>754</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 25/12/2026 : Fiscalité 2027, récolte de blé record et capital-investissement industriel</title>
       <description>Au programme ce matin : la Direction générale des Impôts publie le mode d'emploi fiscal de la loi de finances 2027, avec des mesures concrètes pour les ménages et les entreprises. Ensuite, une excellente nouvelle pour la souveraineté alimentaire du pays : la récolte de blé pourrait plus que doubler cette année. Et enfin, un signal fort pour l'industrie marocaine, avec une levée de fonds de sept cent soixante-cinq millions de dirhams par Upline Investments.</description>
@@ -697,17 +720,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-30</guid>
       <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>328</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 29/10/2026 : Méga-ports royaux, IPO Laprophan et LGV Kénitra-Marrakech</title>
-      <description>Au programme aujourd'hui : le Roi Mohammed VI préside une séance de travail décisive sur deux méga-projets portuaires, Nador West Med et Tanger Med 3. Ensuite, le groupe pharmaceutique Laprophan décroche le feu vert pour la plus grande introduction en Bourse de ces dernières années à Casablanca. Et enfin, Jet Contractors remporte un contrat de plus de quatre cent trente-sept millions de dirhams pour construire cinq gares de la future ligne à grande vitesse entre Kénitra et Marrakech.</description>
-      <itunes:summary>Au programme aujourd'hui : le Roi Mohammed VI préside une séance de travail décisive sur deux méga-projets portuaires, Nador West Med et Tanger Med 3. Ensuite, le groupe pharmaceutique Laprophan décroche le feu vert pour la plus grande introduction en Bourse de ces dernières années à Casablanca. Et enfin, Jet Contractors remporte un contrat de plus de quatre cent trente-sept millions de dirhams pour construire cinq gares de la future ligne à grande vitesse entre Kénitra et Marrakech.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-29.mp3" length="4993707" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>312</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
