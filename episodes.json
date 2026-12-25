@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-25",
+    "date": "2026-12-25",
+    "title": "ÉcoScope — 25/12/2026 : Fiscalité 2027, récolte de blé record et capital-investissement industriel",
+    "description": "Au programme ce matin : la Direction générale des Impôts publie le mode d'emploi fiscal de la loi de finances 2027, avec des mesures concrètes pour les ménages et les entreprises. Ensuite, une excellente nouvelle pour la souveraineté alimentaire du pays : la récolte de blé pourrait plus que doubler cette année. Et enfin, un signal fort pour l'industrie marocaine, avec une levée de fonds de sept cent soixante-cinq millions de dirhams par Upline Investments.",
+    "filename": "ecoscope-2026-12-25.mp3",
+    "bytes": 4360959,
+    "duration": 272
+  },
+  {
     "guid": "ecoscope-2026-12-24",
     "date": "2026-12-24",
     "title": "ÉcoScope — 24/12/2026 : Réforme des retraites, Maroc Telecom au Bénin et programme OEA",
@@ -533,14 +542,5 @@
     "filename": "ecoscope-2026-10-29.mp3",
     "bytes": 4993707,
     "duration": 312
-  },
-  {
-    "guid": "ecoscope-2026-10-28",
-    "date": "2026-10-28",
-    "title": "ÉcoScope — 28/10/2026 : Déficit budgétaire en nette amélioration, Ryanair muscle sa présence au Maroc, et le Royaume grimpe au 4e rang des destinations d'investissement en Afrique",
-    "description": "Au programme ce matin : les finances publiques du Maroc s'améliorent fortement, avec un déficit budgétaire en net recul à fin septembre. Ryanair scelle un partenariat historique avec l'Office National Marocain du Tourisme, avec une programmation hivernale jamais vue. Et le Maroc gagne du terrain sur la carte des investissements en Afrique, selon un rapport de référence. C'est parti.",
-    "filename": "ecoscope-2026-10-28.mp3",
-    "bytes": 5286899,
-    "duration": 330
   }
 ]

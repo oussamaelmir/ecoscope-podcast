@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 07:03:27 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:20:10 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 25/12/2026 : Fiscalité 2027, récolte de blé record et capital-investissement industriel</title>
+      <description>Au programme ce matin : la Direction générale des Impôts publie le mode d'emploi fiscal de la loi de finances 2027, avec des mesures concrètes pour les ménages et les entreprises. Ensuite, une excellente nouvelle pour la souveraineté alimentaire du pays : la récolte de blé pourrait plus que doubler cette année. Et enfin, un signal fort pour l'industrie marocaine, avec une levée de fonds de sept cent soixante-cinq millions de dirhams par Upline Investments.</description>
+      <itunes:summary>Au programme ce matin : la Direction générale des Impôts publie le mode d'emploi fiscal de la loi de finances 2027, avec des mesures concrètes pour les ménages et les entreprises. Ensuite, une excellente nouvelle pour la souveraineté alimentaire du pays : la récolte de blé pourrait plus que doubler cette année. Et enfin, un signal fort pour l'industrie marocaine, avec une levée de fonds de sept cent soixante-cinq millions de dirhams par Upline Investments.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-25.mp3" length="4360959" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>272</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 24/12/2026 : Réforme des retraites, Maroc Telecom au Bénin et programme OEA</title>
       <description>Au programme de cet épisode : une réforme historique des retraites adoptée à l'unanimité par le Parlement, avec un effort budgétaire massif dès 2027 pour des millions de bénéficiaires. Ensuite, Maroc Telecom frappe fort en Afrique en s'emparant d'un opérateur béninois pour devenir numéro un au Bénin. Et enfin, le Maroc lance un programme national pour simplifier et accélérer ses opérations de commerce extérieur.</description>
@@ -697,17 +708,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-29</guid>
       <pubDate>Thu, 29 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>312</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 28/10/2026 : Déficit budgétaire en nette amélioration, Ryanair muscle sa présence au Maroc, et le Royaume grimpe au 4e rang des destinations d'investissement en Afrique</title>
-      <description>Au programme ce matin : les finances publiques du Maroc s'améliorent fortement, avec un déficit budgétaire en net recul à fin septembre. Ryanair scelle un partenariat historique avec l'Office National Marocain du Tourisme, avec une programmation hivernale jamais vue. Et le Maroc gagne du terrain sur la carte des investissements en Afrique, selon un rapport de référence. C'est parti.</description>
-      <itunes:summary>Au programme ce matin : les finances publiques du Maroc s'améliorent fortement, avec un déficit budgétaire en net recul à fin septembre. Ryanair scelle un partenariat historique avec l'Office National Marocain du Tourisme, avec une programmation hivernale jamais vue. Et le Maroc gagne du terrain sur la carte des investissements en Afrique, selon un rapport de référence. C'est parti.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-28.mp3" length="5286899" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>330</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
