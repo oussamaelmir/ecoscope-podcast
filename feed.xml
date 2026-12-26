@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 25 Dec 2026 18:09:04 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:03:29 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 26/12/2026 : Feuille de route sociale d'El Mansouri, lancement du MOREXi et dialogue social ministériel</title>
+      <description>Au menu aujourd'hui : la cheffe du gouvernement Fatima Ezzahra El Mansouri détaille sa feuille de route sociale devant le Parlement, avec des engagements concrets sur le pouvoir d'achat. Ensuite, les exportateurs marocains se dotent d'un tout premier baromètre national pour mesurer leur compétitivité à l'international. Et enfin, une circulaire gouvernementale inédite impose aux ministères de rendre des comptes sur leurs engagements en matière de dialogue social.</description>
+      <itunes:summary>Au menu aujourd'hui : la cheffe du gouvernement Fatima Ezzahra El Mansouri détaille sa feuille de route sociale devant le Parlement, avec des engagements concrets sur le pouvoir d'achat. Ensuite, les exportateurs marocains se dotent d'un tout premier baromètre national pour mesurer leur compétitivité à l'international. Et enfin, une circulaire gouvernementale inédite impose aux ministères de rendre des comptes sur leurs engagements en matière de dialogue social.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-26.mp3" length="4437473" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope Hebdo — semaine du 21 au 25 décembre 2026 : Finances publiques, entreprises et marchés, maroc et le monde</title>
       <description>Au programme aujourd'hui : d'abord, les finances publiques et les marchés, avec la commande publique, les bons du Trésor et les excédents des collectivités territoriales. Ensuite, le monde des entreprises, entre une introduction en bourse record, un rachat dans l'agroalimentaire, le défi du textile et un mouvement stratégique dans la cybersécurité. On parlera aussi d'énergie, d'infrastructure et du grand chantier de Benslimane. Et enfin, le Maroc et le monde, entre attractivité, commerce extérieur, diplomatie économique et paiement électronique.
@@ -709,17 +720,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-10-31</guid>
       <pubDate>Sat, 31 Oct 2026 06:00:00 +0100</pubDate>
       <itunes:duration>305</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 30/10/2026 : Casablanca notée Investment Grade, grands chantiers du PLF 2027, et l'IA au service de la santé</title>
-      <description>Au programme ce matin : Casablanca entre dans l'histoire en décrochant une notation Investment Grade, une première absolue pour une commune marocaine. Ensuite, le projet de loi de finances 2027 dévoile ses grandes ambitions en matière d'eau et d'hydrocarbures, avec des chiffres qui donnent le vertige. Et enfin, la healthtech marocaine signe l'une de ses plus grandes levées de fonds, portée par l'intelligence artificielle appliquée à la santé.</description>
-      <itunes:summary>Au programme ce matin : Casablanca entre dans l'histoire en décrochant une notation Investment Grade, une première absolue pour une commune marocaine. Ensuite, le projet de loi de finances 2027 dévoile ses grandes ambitions en matière d'eau et d'hydrocarbures, avec des chiffres qui donnent le vertige. Et enfin, la healthtech marocaine signe l'une de ses plus grandes levées de fonds, portée par l'intelligence artificielle appliquée à la santé.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-10-30.mp3" length="5254595" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>328</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

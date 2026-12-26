@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-26",
+    "date": "2026-12-26",
+    "title": "ÉcoScope — 26/12/2026 : Feuille de route sociale d'El Mansouri, lancement du MOREXi et dialogue social ministériel",
+    "description": "Au menu aujourd'hui : la cheffe du gouvernement Fatima Ezzahra El Mansouri détaille sa feuille de route sociale devant le Parlement, avec des engagements concrets sur le pouvoir d'achat. Ensuite, les exportateurs marocains se dotent d'un tout premier baromètre national pour mesurer leur compétitivité à l'international. Et enfin, une circulaire gouvernementale inédite impose aux ministères de rendre des comptes sur leurs engagements en matière de dialogue social.",
+    "filename": "ecoscope-2026-12-26.mp3",
+    "bytes": 4437473,
+    "duration": 277
+  },
+  {
     "guid": "ecoscope-hebdo-2026-12-25",
     "date": "2026-12-25",
     "title": "ÉcoScope Hebdo — semaine du 21 au 25 décembre 2026 : Finances publiques, entreprises et marchés, maroc et le monde",
@@ -535,14 +544,5 @@
     "filename": "ecoscope-2026-10-31.mp3",
     "bytes": 4882530,
     "duration": 305
-  },
-  {
-    "guid": "ecoscope-2026-10-30",
-    "date": "2026-10-30",
-    "title": "ÉcoScope — 30/10/2026 : Casablanca notée Investment Grade, grands chantiers du PLF 2027, et l'IA au service de la santé",
-    "description": "Au programme ce matin : Casablanca entre dans l'histoire en décrochant une notation Investment Grade, une première absolue pour une commune marocaine. Ensuite, le projet de loi de finances 2027 dévoile ses grandes ambitions en matière d'eau et d'hydrocarbures, avec des chiffres qui donnent le vertige. Et enfin, la healthtech marocaine signe l'une de ses plus grandes levées de fonds, portée par l'intelligence artificielle appliquée à la santé.",
-    "filename": "ecoscope-2026-10-30.mp3",
-    "bytes": 5254595,
-    "duration": 328
   }
 ]
