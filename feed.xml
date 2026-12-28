@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:12 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:03:29 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 28/12/2026 : Aéronautique, énergie et finance inclusive</title>
+      <description>Au programme aujourd'hui : le Maroc s'impose comme le onzième exportateur mondial de pièces d'avions, une performance qui confirme le poids croissant du Royaume dans les chaînes d'approvisionnement mondiales. Ensuite, nous verrons pourquoi le Maroc affiche la croissance la plus rapide du parc électrique de toute la région MENA. Et enfin, un programme de coopération allemande qui va former mille personnes à la gestion financière d'ici 2028, avec un focus particulier sur les femmes rurales et les jeunes.</description>
+      <itunes:summary>Au programme aujourd'hui : le Maroc s'impose comme le onzième exportateur mondial de pièces d'avions, une performance qui confirme le poids croissant du Royaume dans les chaînes d'approvisionnement mondiales. Ensuite, nous verrons pourquoi le Maroc affiche la croissance la plus rapide du parc électrique de toute la région MENA. Et enfin, un programme de coopération allemande qui va former mille personnes à la gestion financière d'ici 2028, avec un focus particulier sur les femmes rurales et les jeunes.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-28.mp3" length="4442391" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 27/12/2026 : OCP lève 5 milliards, le commerce Maroc-Chine bat des records, et le mécanisme carbone européen défie les exportateurs marocains</title>
       <description>Au programme aujourd'hui : OCP réussit une deuxième opération obligataire majeure en 2026 et lève encore cinq milliards de dirhams sur le marché national. Côté international, les échanges commerciaux entre le Maroc et la Chine frôlent les dix milliards de dollars en seulement neuf mois. Et enfin, le mécanisme d'ajustement carbone aux frontières de l'Union européenne est désormais pleinement en vigueur : quelles conséquences pour les industriels marocains qui exportent vers l'Europe ?</description>
@@ -709,17 +720,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-11-02</guid>
       <pubDate>Mon, 02 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:duration>287</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 01/11/2026 : IDE en hausse, Nador West Med lancé, et PLF 2027 défendu par Lekjaa</title>
-      <description>Au programme aujourd'hui : des chiffres remarquables sur les investissements étrangers et les transferts de la diaspora marocaine, qui témoignent d'une confiance solide dans l'économie nationale. Nous verrons ensuite le lancement historique du premier terminal à conteneurs du port Nador West Med. Et enfin, retour sur les débats budgétaires à la Chambre des représentants, où le ministre des Finances a défendu les grandes orientations du projet de loi de finances 2027.</description>
-      <itunes:summary>Au programme aujourd'hui : des chiffres remarquables sur les investissements étrangers et les transferts de la diaspora marocaine, qui témoignent d'une confiance solide dans l'économie nationale. Nous verrons ensuite le lancement historique du premier terminal à conteneurs du port Nador West Med. Et enfin, retour sur les débats budgétaires à la Chambre des représentants, où le ministre des Finances a défendu les grandes orientations du projet de loi de finances 2027.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-01.mp3" length="5141690" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>321</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

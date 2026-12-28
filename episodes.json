@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-28",
+    "date": "2026-12-28",
+    "title": "ÉcoScope — 28/12/2026 : Aéronautique, énergie et finance inclusive",
+    "description": "Au programme aujourd'hui : le Maroc s'impose comme le onzième exportateur mondial de pièces d'avions, une performance qui confirme le poids croissant du Royaume dans les chaînes d'approvisionnement mondiales. Ensuite, nous verrons pourquoi le Maroc affiche la croissance la plus rapide du parc électrique de toute la région MENA. Et enfin, un programme de coopération allemande qui va former mille personnes à la gestion financière d'ici 2028, avec un focus particulier sur les femmes rurales et les jeunes.",
+    "filename": "ecoscope-2026-12-28.mp3",
+    "bytes": 4442391,
+    "duration": 277
+  },
+  {
     "guid": "ecoscope-2026-12-27",
     "date": "2026-12-27",
     "title": "ÉcoScope — 27/12/2026 : OCP lève 5 milliards, le commerce Maroc-Chine bat des records, et le mécanisme carbone européen défie les exportateurs marocains",
@@ -535,14 +544,5 @@
     "filename": "ecoscope-2026-11-02.mp3",
     "bytes": 4608797,
     "duration": 287
-  },
-  {
-    "guid": "ecoscope-2026-11-01",
-    "date": "2026-11-01",
-    "title": "ÉcoScope — 01/11/2026 : IDE en hausse, Nador West Med lancé, et PLF 2027 défendu par Lekjaa",
-    "description": "Au programme aujourd'hui : des chiffres remarquables sur les investissements étrangers et les transferts de la diaspora marocaine, qui témoignent d'une confiance solide dans l'économie nationale. Nous verrons ensuite le lancement historique du premier terminal à conteneurs du port Nador West Med. Et enfin, retour sur les débats budgétaires à la Chambre des représentants, où le ministre des Finances a défendu les grandes orientations du projet de loi de finances 2027.",
-    "filename": "ecoscope-2026-11-01.mp3",
-    "bytes": 5141690,
-    "duration": 321
   }
 ]
