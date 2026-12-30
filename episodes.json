@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-30",
+    "date": "2026-12-30",
+    "title": "ÉcoScope — 30/12/2026 : CGI 2027 publié, agence DIFAA créée et sept nouveaux trains pour l'ONCF",
+    "description": "Au programme aujourd'hui : la Direction générale des impôts publie le Code général des impôts 2027 et la Charte du contribuable, deux documents que toutes les entreprises et tous les ménages ont intérêt à connaître. Ensuite, l'industrie marocaine de la défense franchit deux grandes étapes en une seule journée. Et enfin, l'ONCF commande sept trains supplémentaires pour cent cinquante millions d'euros afin de renforcer ses grandes lignes.",
+    "filename": "ecoscope-2026-12-30.mp3",
+    "bytes": 4270256,
+    "duration": 266
+  },
+  {
     "guid": "ecoscope-2026-12-29",
     "date": "2026-12-29",
     "title": "ÉcoScope — 29/12/2026 : Déficit budgétaire en recul, réforme fiscale 2027 et grands investissements régionaux",
@@ -535,14 +544,5 @@
     "filename": "ecoscope-2026-11-04.mp3",
     "bytes": 4892133,
     "duration": 305
-  },
-  {
-    "guid": "ecoscope-2026-11-03",
-    "date": "2026-11-03",
-    "title": "ÉcoScope — 03/11/2026 : Trésor obligataire sous pression, Managem reprend sa cotation et Jet Energy en Bourse",
-    "description": "Au programme ce matin : le Trésor marocain adapte sa stratégie d'emprunt face à la remontée des taux longs, le groupe minier Managem reprend sa cotation en Bourse après plusieurs jours de suspension, et l'introduction en Bourse de Jet Energy attire l'attention des analystes qui recommandent la patience aux investisseurs.",
-    "filename": "ecoscope-2026-11-03.mp3",
-    "bytes": 4531918,
-    "duration": 283
   }
 ]

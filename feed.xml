@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Tue, 29 Dec 2026 07:51:30 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:03:29 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 30/12/2026 : CGI 2027 publié, agence DIFAA créée et sept nouveaux trains pour l'ONCF</title>
+      <description>Au programme aujourd'hui : la Direction générale des impôts publie le Code général des impôts 2027 et la Charte du contribuable, deux documents que toutes les entreprises et tous les ménages ont intérêt à connaître. Ensuite, l'industrie marocaine de la défense franchit deux grandes étapes en une seule journée. Et enfin, l'ONCF commande sept trains supplémentaires pour cent cinquante millions d'euros afin de renforcer ses grandes lignes.</description>
+      <itunes:summary>Au programme aujourd'hui : la Direction générale des impôts publie le Code général des impôts 2027 et la Charte du contribuable, deux documents que toutes les entreprises et tous les ménages ont intérêt à connaître. Ensuite, l'industrie marocaine de la défense franchit deux grandes étapes en une seule journée. Et enfin, l'ONCF commande sept trains supplémentaires pour cent cinquante millions d'euros afin de renforcer ses grandes lignes.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-30.mp3" length="4270256" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>266</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 29/12/2026 : Déficit budgétaire en recul, réforme fiscale 2027 et grands investissements régionaux</title>
       <description>Au programme aujourd'hui : les finances publiques marocaines affichent une nette amélioration, avec un déficit budgétaire en recul de plus de treize milliards de dirhams sur un an. Ensuite, la loi de finances 2027 entre dans le concret, avec des changements qui touchent directement vos impôts, que vous soyez salarié, chef d'entreprise ou auto-entrepreneur. Et enfin, deux signaux forts pour l'investissement : un financement international massif pour un groupe marocain, et un fonds régional inédit lancé par la région Casablanca-Settat.</description>
@@ -709,17 +720,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-11-04</guid>
       <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:duration>305</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 03/11/2026 : Trésor obligataire sous pression, Managem reprend sa cotation et Jet Energy en Bourse</title>
-      <description>Au programme ce matin : le Trésor marocain adapte sa stratégie d'emprunt face à la remontée des taux longs, le groupe minier Managem reprend sa cotation en Bourse après plusieurs jours de suspension, et l'introduction en Bourse de Jet Energy attire l'attention des analystes qui recommandent la patience aux investisseurs.</description>
-      <itunes:summary>Au programme ce matin : le Trésor marocain adapte sa stratégie d'emprunt face à la remontée des taux longs, le groupe minier Managem reprend sa cotation en Bourse après plusieurs jours de suspension, et l'introduction en Bourse de Jet Energy attire l'attention des analystes qui recommandent la patience aux investisseurs.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-03.mp3" length="4531918" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>283</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
