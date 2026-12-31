@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 30 Dec 2026 07:03:29 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:03:26 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 31/12/2026 : Confiance en bourse au plus bas, sécheresse agricole et investissement chinois dans le textile</title>
+      <description>Au programme aujourd'hui : la confiance des investisseurs en bourse atteint son plus bas niveau depuis quatre ans, et les perspectives pour 2027 restent fragiles. Côté agriculture, le déficit pluviométrique est alarmant, avec seulement quarante-trois pour cent des pluies normales reçues depuis septembre. Et enfin, bonne nouvelle pour l'emploi dans la région Fès-Meknès : un groupe chinois annonce un investissement de près de deux cent cinquante millions de dirhams dans le textile.</description>
+      <itunes:summary>Au programme aujourd'hui : la confiance des investisseurs en bourse atteint son plus bas niveau depuis quatre ans, et les perspectives pour 2027 restent fragiles. Côté agriculture, le déficit pluviométrique est alarmant, avec seulement quarante-trois pour cent des pluies normales reçues depuis septembre. Et enfin, bonne nouvelle pour l'emploi dans la région Fès-Meknès : un groupe chinois annonce un investissement de près de deux cent cinquante millions de dirhams dans le textile.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-12-31.mp3" length="4207184" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 +0100</pubDate>
+      <itunes:duration>262</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 30/12/2026 : CGI 2027 publié, agence DIFAA créée et sept nouveaux trains pour l'ONCF</title>
       <description>Au programme aujourd'hui : la Direction générale des impôts publie le Code général des impôts 2027 et la Charte du contribuable, deux documents que toutes les entreprises et tous les ménages ont intérêt à connaître. Ensuite, l'industrie marocaine de la défense franchit deux grandes étapes en une seule journée. Et enfin, l'ONCF commande sept trains supplémentaires pour cent cinquante millions d'euros afin de renforcer ses grandes lignes.</description>
@@ -709,17 +720,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-11-05</guid>
       <pubDate>Thu, 05 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:duration>306</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 04/11/2026 : Pouvoir d'achat, Tanger Med 3 et textile marocain</title>
-      <description>Au programme de cet épisode : le gouvernement sort de sa réserve sur la question du pouvoir d'achat et crée une commission interministérielle pour surveiller les prix. Dans le Nord du Maroc, Tanger Med annonce une troisième phase d'extension à huit milliards de dirhams, dans une région qui concentre plus de vingt et un milliards d'investissements pour 2027. Et enfin, le secteur textile veut rompre avec la sous-traitance grâce à deux virgule trois milliards de dirhams engagés pour produire davantage sur le sol marocain.</description>
-      <itunes:summary>Au programme de cet épisode : le gouvernement sort de sa réserve sur la question du pouvoir d'achat et crée une commission interministérielle pour surveiller les prix. Dans le Nord du Maroc, Tanger Med annonce une troisième phase d'extension à huit milliards de dirhams, dans une région qui concentre plus de vingt et un milliards d'investissements pour 2027. Et enfin, le secteur textile veut rompre avec la sous-traitance grâce à deux virgule trois milliards de dirhams engagés pour produire davantage sur le sol marocain.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-04.mp3" length="4892133" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>305</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

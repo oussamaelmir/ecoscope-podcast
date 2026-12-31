@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2026-12-31",
+    "date": "2026-12-31",
+    "title": "ÉcoScope — 31/12/2026 : Confiance en bourse au plus bas, sécheresse agricole et investissement chinois dans le textile",
+    "description": "Au programme aujourd'hui : la confiance des investisseurs en bourse atteint son plus bas niveau depuis quatre ans, et les perspectives pour 2027 restent fragiles. Côté agriculture, le déficit pluviométrique est alarmant, avec seulement quarante-trois pour cent des pluies normales reçues depuis septembre. Et enfin, bonne nouvelle pour l'emploi dans la région Fès-Meknès : un groupe chinois annonce un investissement de près de deux cent cinquante millions de dirhams dans le textile.",
+    "filename": "ecoscope-2026-12-31.mp3",
+    "bytes": 4207184,
+    "duration": 262
+  },
+  {
     "guid": "ecoscope-2026-12-30",
     "date": "2026-12-30",
     "title": "ÉcoScope — 30/12/2026 : CGI 2027 publié, agence DIFAA créée et sept nouveaux trains pour l'ONCF",
@@ -535,14 +544,5 @@
     "filename": "ecoscope-2026-11-05.mp3",
     "bytes": 4909743,
     "duration": 306
-  },
-  {
-    "guid": "ecoscope-2026-11-04",
-    "date": "2026-11-04",
-    "title": "ÉcoScope — 04/11/2026 : Pouvoir d'achat, Tanger Med 3 et textile marocain",
-    "description": "Au programme de cet épisode : le gouvernement sort de sa réserve sur la question du pouvoir d'achat et crée une commission interministérielle pour surveiller les prix. Dans le Nord du Maroc, Tanger Med annonce une troisième phase d'extension à huit milliards de dirhams, dans une région qui concentre plus de vingt et un milliards d'investissements pour 2027. Et enfin, le secteur textile veut rompre avec la sous-traitance grâce à deux virgule trois milliards de dirhams engagés pour produire davantage sur le sol marocain.",
-    "filename": "ecoscope-2026-11-04.mp3",
-    "bytes": 4892133,
-    "duration": 305
   }
 ]
