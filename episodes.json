@@ -1,5 +1,16 @@
 [
   {
+    "guid": "ecoscope-hebdo-2027-01-01",
+    "date": "2027-01-01",
+    "title": "ÉcoScope Hebdo — semaine du 28 décembre au 1 janvier 2027 : Bilan 2026, industrie et infrastructures, eau et énergie",
+    "description": "Au programme de cette édition : d'abord un bilan de l'économie marocaine en 2026, entre croissance, pouvoir d'achat et finances publiques. Puis nous ferons le point sur l'industrie et les infrastructures, avec Nador West Med, l'aéronautique, l'automobile et les dernières opérations capitalistiques. Nous regarderons ensuite du côté des marchés financiers et de l'épargne, avant de terminer par les grands enjeux de l'eau, de l'énergie et de la souveraineté du Maroc dans ces domaines.\n\nAu sommaire :\n• Bilan économique 2026 : Croissance à 4,3 % au T3-2026, mais demande intérieure en repli ; Pouvoir d'achat : les prix restent 16 % au-dessus de leur niveau de 2021 ; Finances publiques : le déficit recule mais les importations creusent la balance commerciale ; Retraites : une revalorisation de 10,6 MMDH adoptée par le Parlement\n• Industrie et infrastructures : Nador West Med : un nouveau pôle industrialo-portuaire redessine la géographie économique de l'Oriental ; Aéronautique et automobile : les deux locomotives de l'export franchissent de nouveaux caps ; Marsa Maroc prend les commandes de la SNTL et de la SOSIPO ; OCP vise 49,9 % d'une joint-venture d'engrais aux États-Unis avec CHS\n• Marchés financiers et épargne : Bourse de Casablanca : clôture 2026 sur une chute de 14,2 %, la pire depuis trois ans ; Épargne en hausse mais sous-utilisée : le défi de la mobilisation des ressources ; Fiscalité et placements : ce que 2027 change pour les salariés, les retraites complémentaires et les carburants\n• Eau, énergie et souveraineté : Sécurité hydrique : deux ans d'eau potable garantis, mais la sécheresse agricole inquiète ; Dessalement : trois grands projets en préparation pour 500 millions de m³/an supplémentaires ; Gaz naturel : la dépendance persiste malgré un rebond limité de la production nationale",
+    "filename": "ecoscope-hebdo-2027-01-01.mp3",
+    "bytes": 12478568,
+    "duration": 779,
+    "kind": "weekly",
+    "hour": 17
+  },
+  {
     "guid": "ecoscope-2027-01-01",
     "date": "2027-01-01",
     "title": "ÉcoScope — 01/01/2027 : Douanes, balance commerciale et énergie",
@@ -535,14 +546,5 @@
     "filename": "ecoscope-2026-11-07.mp3",
     "bytes": 4864540,
     "duration": 303
-  },
-  {
-    "guid": "ecoscope-2026-11-06",
-    "date": "2026-11-06",
-    "title": "ÉcoScope — 06/11/2026 : Rebond de la Bourse, crédit moins cher et Fonds Mohammed VI à 7,2 milliards",
-    "description": "Au programme ce matin : la Bourse de Casablanca signe une semaine de reprise spectaculaire, avec un MASI en hausse de près de cinq pour cent. Côté banques, le coût du crédit continue de reculer et les dépôts franchissent un nouveau seuil. Et enfin, le Fonds Mohammed VI pour l'Investissement publie son premier rapport d'impact : sept virgule deux milliards de dirhams engagés, et des effets concrets sur l'emploi et les territoires.",
-    "filename": "ecoscope-2026-11-06.mp3",
-    "bytes": 4913083,
-    "duration": 306
   }
 ]
