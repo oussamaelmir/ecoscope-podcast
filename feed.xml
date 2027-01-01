@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 31 Dec 2026 07:03:26 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:03:22 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 01/01/2027 : Douanes, balance commerciale et énergie</title>
+      <description>Au programme ce matin : la loi de finances 2027 entre en vigueur dès aujourd'hui avec des mesures douanières concrètes pour les ménages et les entreprises. Nous ferons aussi le point sur la balance commerciale du Maroc à fin novembre, entre un déficit qui se creuse et un tourisme qui bat des records. Et enfin, une grande nouvelle dans l'énergie : deux nouvelles centrales électriques vont être construites près de Tanger, confiées à un consortium maroco-chinois.</description>
+      <itunes:summary>Au programme ce matin : la loi de finances 2027 entre en vigueur dès aujourd'hui avec des mesures douanières concrètes pour les ménages et les entreprises. Nous ferons aussi le point sur la balance commerciale du Maroc à fin novembre, entre un déficit qui se creuse et un tourisme qui bat des records. Et enfin, une grande nouvelle dans l'énergie : deux nouvelles centrales électriques vont être construites près de Tanger, confiées à un consortium maroco-chinois.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2027-01-01.mp3" length="4786371" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:00 +0100</pubDate>
+      <itunes:duration>299</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope — 31/12/2026 : Confiance en bourse au plus bas, sécheresse agricole et investissement chinois dans le textile</title>
       <description>Au programme aujourd'hui : la confiance des investisseurs en bourse atteint son plus bas niveau depuis quatre ans, et les perspectives pour 2027 restent fragiles. Côté agriculture, le déficit pluviométrique est alarmant, avec seulement quarante-trois pour cent des pluies normales reçues depuis septembre. Et enfin, bonne nouvelle pour l'emploi dans la région Fès-Meknès : un groupe chinois annonce un investissement de près de deux cent cinquante millions de dirhams dans le textile.</description>
@@ -708,17 +719,6 @@ Au sommaire :
       <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-06.mp3" length="4913083" type="audio/mpeg"/>
       <guid isPermaLink="false">ecoscope-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>306</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 05/11/2026 : Choc alimentaire mondial, aide au transport routier et marché auto en plein boom</title>
-      <description>Au programme aujourd'hui : une alerte sérieuse sur les prix alimentaires mondiaux, avec une hausse cumulée attendue de plus de dix-huit pour cent sur deux ans qui fait peser une pression inédite sur le pouvoir d'achat des Marocains et sur le budget de l'État. Nous parlerons ensuite de la nouvelle aide exceptionnelle de quatre cents millions de dirhams débloquée par le gouvernement pour le secteur du transport routier. Et enfin, bonne nouvelle pour l'industrie automobile : le marché a bondi de plus de trente-trois pour cent en 2025, avec deux cent trente-cinq mille véhicules vendus.</description>
-      <itunes:summary>Au programme aujourd'hui : une alerte sérieuse sur les prix alimentaires mondiaux, avec une hausse cumulée attendue de plus de dix-huit pour cent sur deux ans qui fait peser une pression inédite sur le pouvoir d'achat des Marocains et sur le budget de l'État. Nous parlerons ensuite de la nouvelle aide exceptionnelle de quatre cents millions de dirhams débloquée par le gouvernement pour le secteur du transport routier. Et enfin, bonne nouvelle pour l'industrie automobile : le marché a bondi de plus de trente-trois pour cent en 2025, avec deux cent trente-cinq mille véhicules vendus.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-05.mp3" length="4909743" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:duration>306</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
