@@ -1,5 +1,14 @@
 [
   {
+    "guid": "ecoscope-2027-01-02",
+    "date": "2027-01-02",
+    "title": "ÉcoScope — 02/01/2027 : Baisse des carburants, records du tourisme et nouveau parc logistique à Ouled Saleh",
+    "description": "Au programme de cet épisode : les prix à la pompe repartent à la baisse dès ce premier jour de l'année, avec jusqu'à trente centimes de moins par litre. Le tourisme, lui, confirme une excellente dynamique avec cent quarante-trois milliards de dirhams de recettes à fin novembre 2026. Et enfin, un vaste parc logistique de cinq cent mille mètres carrés ouvre ses portes au sud de Casablanca, dans la zone d'Ouled Saleh.",
+    "filename": "ecoscope-2027-01-02.mp3",
+    "bytes": 4325860,
+    "duration": 270
+  },
+  {
     "guid": "ecoscope-hebdo-2027-01-01",
     "date": "2027-01-01",
     "title": "ÉcoScope Hebdo — semaine du 28 décembre au 1 janvier 2027 : Bilan 2026, industrie et infrastructures, eau et énergie",
@@ -537,14 +546,5 @@
     "filename": "ecoscope-2026-11-08.mp3",
     "bytes": 4784339,
     "duration": 298
-  },
-  {
-    "guid": "ecoscope-2026-11-07",
-    "date": "2026-11-07",
-    "title": "ÉcoScope — 07/11/2026 : Nador West Med, facture énergétique et PLF 2027",
-    "description": "Au programme aujourd'hui : le port Nador West Med entre officiellement en service et les provinces du Sud s'affirment comme un nouveau moteur de croissance pour le Maroc. Nous verrons aussi comment la guerre au Moyen-Orient alourdit dangereusement la facture énergétique du Royaume. Et enfin, le projet de loi de finances 2027 dévoile des priorités ambitieuses : un bond spectaculaire du budget de l'emploi et des milliards pour les infrastructures.",
-    "filename": "ecoscope-2026-11-07.mp3",
-    "bytes": 4864540,
-    "duration": 303
   }
 ]

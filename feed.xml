@@ -26,7 +26,18 @@
       <itunes:category text="Business News"/>
     </itunes:category>
     <atom:link href="https://oussamaelmir.github.io/ecoscope-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 01 Jan 2027 18:07:35 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:03:06 +0100</lastBuildDate>
+    <item>
+      <title>ÉcoScope — 02/01/2027 : Baisse des carburants, records du tourisme et nouveau parc logistique à Ouled Saleh</title>
+      <description>Au programme de cet épisode : les prix à la pompe repartent à la baisse dès ce premier jour de l'année, avec jusqu'à trente centimes de moins par litre. Le tourisme, lui, confirme une excellente dynamique avec cent quarante-trois milliards de dirhams de recettes à fin novembre 2026. Et enfin, un vaste parc logistique de cinq cent mille mètres carrés ouvre ses portes au sud de Casablanca, dans la zone d'Ouled Saleh.</description>
+      <itunes:summary>Au programme de cet épisode : les prix à la pompe repartent à la baisse dès ce premier jour de l'année, avec jusqu'à trente centimes de moins par litre. Le tourisme, lui, confirme une excellente dynamique avec cent quarante-trois milliards de dirhams de recettes à fin novembre 2026. Et enfin, un vaste parc logistique de cinq cent mille mètres carrés ouvre ses portes au sud de Casablanca, dans la zone d'Ouled Saleh.</itunes:summary>
+      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2027-01-02.mp3" length="4325860" type="audio/mpeg"/>
+      <guid isPermaLink="false">ecoscope-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 +0100</pubDate>
+      <itunes:duration>270</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ÉcoScope Hebdo — semaine du 28 décembre au 1 janvier 2027 : Bilan 2026, industrie et infrastructures, eau et énergie</title>
       <description>Au programme de cette édition : d'abord un bilan de l'économie marocaine en 2026, entre croissance, pouvoir d'achat et finances publiques. Puis nous ferons le point sur l'industrie et les infrastructures, avec Nador West Med, l'aéronautique, l'automobile et les dernières opérations capitalistiques. Nous regarderons ensuite du côté des marchés financiers et de l'épargne, avant de terminer par les grands enjeux de l'eau, de l'énergie et de la souveraineté du Maroc dans ces domaines.
@@ -721,17 +732,6 @@ Au sommaire :
       <guid isPermaLink="false">ecoscope-2026-11-08</guid>
       <pubDate>Sun, 08 Nov 2026 06:00:00 +0100</pubDate>
       <itunes:duration>298</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>ÉcoScope — 07/11/2026 : Nador West Med, facture énergétique et PLF 2027</title>
-      <description>Au programme aujourd'hui : le port Nador West Med entre officiellement en service et les provinces du Sud s'affirment comme un nouveau moteur de croissance pour le Maroc. Nous verrons aussi comment la guerre au Moyen-Orient alourdit dangereusement la facture énergétique du Royaume. Et enfin, le projet de loi de finances 2027 dévoile des priorités ambitieuses : un bond spectaculaire du budget de l'emploi et des milliards pour les infrastructures.</description>
-      <itunes:summary>Au programme aujourd'hui : le port Nador West Med entre officiellement en service et les provinces du Sud s'affirment comme un nouveau moteur de croissance pour le Maroc. Nous verrons aussi comment la guerre au Moyen-Orient alourdit dangereusement la facture énergétique du Royaume. Et enfin, le projet de loi de finances 2027 dévoile des priorités ambitieuses : un bond spectaculaire du budget de l'emploi et des milliards pour les infrastructures.</itunes:summary>
-      <enclosure url="https://oussamaelmir.github.io/ecoscope-podcast/episodes/ecoscope-2026-11-07.mp3" length="4864540" type="audio/mpeg"/>
-      <guid isPermaLink="false">ecoscope-2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0100</pubDate>
-      <itunes:duration>303</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
